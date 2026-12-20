@@ -1,0 +1,709 @@
+{
+  "assist": {
+    "title": "My assist | uni-assist",
+    "url": "https://my.uni-assist.de/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "bhtg": {
+    "title": "Studiengang: Admission & Application",
+    "url": "https://studiengang.bht-berlin.de/en/ds-master/admission-application",
+    "checked": "2026-12-21"
+  },
+  "bonnd": {
+    "title": "Deadlines at a glance — Institute of Computer Science",
+    "url": "https://www.informatik.uni-bonn.de/en/studies/examination-office/deadlines-at-a-glance",
+    "checked": "2026-12-21"
+  },
+  "bonnportal": {
+    "title": "Bonn application portal · linked by department, reachability unconfirmed",
+    "url": "https://application.uni-bonn.de/",
+    "checked": "2026-12-21"
+  },
+  "dortds": {
+    "title": "TU Dortmund · Data Science MSc admissions",
+    "url": "https://statistik.tu-dortmund.de/en/studies/degrees/data-science-msc/admission/",
+    "checked": "2026-12-21"
+  },
+  "dread": {
+    "title": "Admission — Faculty of Computer Science — TU Dresden",
+    "url": "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en",
+    "checked": "2026-12-21"
+  },
+  "dread2": {
+    "title": "Aptitude assessment procedure Computer Science (Master) ✔ TU Dresden",
+    "url": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_eignungsfeststellung_detail?autoid=73&set_language=en",
+    "checked": "2026-12-21"
+  },
+  "engpass": {
+    "title": "English as an admission requirement for degree programmes at the University of Passau - University of Passau",
+    "url": "https://www.uni-passau.de/en/apply/requirements-for-study/english",
+    "checked": "2026-12-21"
+  },
+  "f0": {
+    "title": "Fees for applications from non-EU states | FAU",
+    "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/fees-for-applications-from-non-eu-states/",
+    "checked": "2026-12-21"
+  },
+  "f1": {
+    "title": "Application - Artificial Intelligence (B.Sc./M.Sc.)",
+    "url": "https://www.ai.study.fau.eu/prospective-students/master-ai/application-master/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "f10": {
+    "title": "Communications and Multimedia Engineering (M.Sc.) | FAU",
+    "url": "https://www.fau.eu/degree-program/communications-and-multimedia-engineering-m-sc/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "f11": {
+    "title": "Artificial Intelligence (AI) (M.Sc.) | FAU",
+    "url": "https://www.fau.eu/degree-program/artificial-intelligence-ai-m-sc/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "f12": {
+    "title": "Dept. of Computer Sci.: Computer Science (B.Sc./M.Sc.)",
+    "url": "https://www.cs.rptu.de/en/studium/studiengaenge/bm-inf/",
+    "checked": "2026-12-21"
+  },
+  "f2": {
+    "title": "Data Science (M.Sc.) | FAU",
+    "url": "https://www.fau.eu/degree-program/data-science-m-sc",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "f3": {
+    "title": "International Information Systems (IIS) (M.Sc.) | FAU",
+    "url": "https://www.fau.eu/degree-program/international-information-systems-iis-m-sc/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "f4": {
+    "title": "Computational Engineering (CE) (M.Sc.) | FAU",
+    "url": "https://www.fau.eu/degree-program/computational-engineering-ce-m-sc/",
+    "checked": "2026-12-21"
+  },
+  "f5": {
+    "title": "Informatik (M.Sc.) | FAU",
+    "url": "https://www.fau.eu/degree-program/informatik-m-sc/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "f6": {
+    "title": "Information and Communication Technology (IuK) (M.Sc.) | FAU",
+    "url": "https://www.fau.eu/degree-program/information-and-communication-technology-iuk-m-sc/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "f9": {
+    "title": "English language certificates accepted by Hochschule Bonn-Rhein-Sieg | Hochschule Bonn-Rhein-Sieg (H-BRS)",
+    "url": "https://www.h-brs.de/en/spz/english-language-certificates",
+    "checked": "2026-12-21"
+  },
+  "gl": {
+    "title": "English Language Proficiency for Applied Computer Science MSc and Applied Data Science MSc - Georg-August-Universität Göttingen",
+    "url": "https://www.uni-goettingen.de/en/630842.html",
+    "checked": "2026-12-21"
+  },
+  "hil": {
+    "title": "Apply @University of Hildesheim",
+    "url": "https://www.ismll.uni-hildesheim.de/apply/",
+    "checked": "2026-12-21"
+  },
+  "htwg": {
+    "title": "Hochschule Konstanz: Anerkennung",
+    "url": "https://www.htwg-konstanz.de/studium/studienkolleg-der-htwg-konstanz/zeugnisanerkennung",
+    "checked": "2026-12-21"
+  },
+  "htwp": {
+    "title": "MPMD application form",
+    "url": "https://mpmd.htw-berlin.de/applying/mpmd-application-form",
+    "checked": "2026-12-21"
+  },
+  "kasad": {
+    "title": "Application and admission - UNI",
+    "url": "https://www.uni-kassel.de/uni/en/study/artificial-intelligence-and-data-science-master/application-and-admission.html",
+    "checked": "2026-12-21"
+  },
+  "kobguide": {
+    "title": "Apply Now! | University of Koblenz",
+    "url": "https://www.uni-koblenz.de/en/international-relations-office/incomings/degree-seeking-students/apply-now",
+    "checked": "2026-12-21"
+  },
+  "manlang": {
+    "title": "Master's Programs - Foreign Language Requirements | University of Mannheim",
+    "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/the-a-to-z-of-applying/masters-programs-foreign-language-requirements",
+    "checked": "2026-12-21"
+  },
+  "munlang": {
+    "title": "Application / Admission | Department of Information Systems",
+    "url": "https://www.wi.uni-muenster.de/prospective-students/our-courses-study/master-science-information-systems/application-and-admission",
+    "checked": "2026-12-21"
+  },
+  "page10": {
+    "title": "Data Science • Education • Freie Universität Berlin",
+    "url": "https://www.fu-berlin.de/en/studium/studienangebot/master/data-science/index.html",
+    "checked": "2026-12-21"
+  },
+  "page11": {
+    "title": "Master Artificial Intelligence — Institute of Computer Science",
+    "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-artificial-intelligence",
+    "checked": "2026-12-21"
+  },
+  "page12": {
+    "title": "Master Computer Science — Institute of Computer Science",
+    "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-computer-science",
+    "checked": "2026-12-21"
+  },
+  "page128": {
+    "title": "Master Cyber Security — Institute of Computer Science",
+    "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-cyber-security",
+    "checked": "2026-12-21"
+  },
+  "page13": {
+    "title": "Data Science M.Sc. - Fakultät Statistik - TU Dortmund",
+    "url": "https://statistik.tu-dortmund.de/en/studies/degrees/data-science-msc/?tabindex=1",
+    "checked": "2026-12-21"
+  },
+  "page131": {
+    "title": "IT Security • TU Darmstadt",
+    "url": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/itsecurity_msc.en.jsp",
+    "checked": "2026-12-21"
+  },
+  "page17": {
+    "title": "Data Science (M.Sc.)",
+    "url": "https://www.uni-augsburg.de/en/studium/studienangebot/uebersicht/data-science-msc/",
+    "checked": "2026-12-21"
+  },
+  "page174": {
+    "title": "Usability Engineering, MSc - HSRW",
+    "url": "https://www.hochschule-rhein-waal.de/en/usability-engineering-msc",
+    "checked": "2026-12-21"
+  },
+  "page19": {
+    "title": "Master's degree program Computer Science – Computer Science – TU Darmstadt",
+    "url": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/computer_science_msc.en.jsp",
+    "checked": "2026-12-21"
+  },
+  "page191": {
+    "title": "Computer Science International - Universität Rostock",
+    "url": "https://www.uni-rostock.de/computer-science-international-master/",
+    "checked": "2026-12-21"
+  },
+  "page20": {
+    "title": "Artificial Intelligence and Machine Learning M.Sc. – Computer Science – TU Darmstadt",
+    "url": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp",
+    "checked": "2026-12-21"
+  },
+  "page203": {
+    "title": "Cyber Security, Master of Science (M.Sc.) - Study programme Cyber Security (M.Sc.) - BTU Cottbus-Senftenberg",
+    "url": "https://www.b-tu.de/en/cybersecurity-ms",
+    "checked": "2026-12-21"
+  },
+  "page26": {
+    "title": "Master Artificial Intelligence & Extended Reality - Institute of Computer Science",
+    "url": "https://www.informatik.uni-wuerzburg.de/en/studium/studiengaenge/master-artificial-intelligence-extended-reality/",
+    "checked": "2026-12-21"
+  },
+  "page27": {
+    "title": "Mannheim Master in Data Science | University of Mannheim",
+    "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-data-science",
+    "checked": "2026-12-21"
+  },
+  "page29": {
+    "title": "Master of Science Information Systems | Department of Information Systems",
+    "url": "https://www.wi.uni-muenster.de/prospective-students/our-courses-study/master-science-information-systems",
+    "checked": "2026-12-21"
+  },
+  "page35": {
+    "title": "Web and Data Science | University of Koblenz",
+    "url": "https://www.uni-koblenz.de/en/degree-programs/web-and-data-science-msc",
+    "checked": "2026-12-21"
+  },
+  "page43": {
+    "title": "Artificial Intelligence and Data Science (Master) - UNI",
+    "url": "https://www.uni-kassel.de/uni/en/study/artificial-intelligence-and-data-science-master.html?cHash=54ab0f271effd0d1b898f322475e0395&search-q=the0%22XOR%28if%28now%28%29%3Dsysdate%28%29%2Csleep%2815%29%2C0%29%29XOR%22Z&search-url=https%3A%2F%2Fwww.bing.com%2Fsearch%3Fq%3D_SWORD_+site%3Auni-kassel.de",
+    "checked": "2026-12-21"
+  },
+  "page57": {
+    "title": "Study Computer Science (Master) ✔ TU Dresden",
+    "url": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=73&set_language=en%29%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%80%81%E5%AD%A6%E7%BF%92%E8%A6%81%E4%BB%B6%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%E6%9C%80%E3%82%82%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%93%E3%81%A8%E3%81%AB%E3%80%81%E6%9C%80%E6%96%B0%E3%81%AE%E8%A9%95%E4%BE%A1%E8%A6%8F%E5%89%87",
+    "checked": "2026-12-21"
+  },
+  "page6": {
+    "title": "Admission Requirements: Management & Data Science | Leuphana",
+    "url": "https://www.leuphana.de/en/graduate-school/masters-programmes/management-data-science/admission-and-requirements.html",
+    "checked": "2026-12-21"
+  },
+  "page61": {
+    "title": "Communications and Signal Processing (M.Sc.) | Technische Universität Ilmenau",
+    "url": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/communications-and-signal-processing-msc",
+    "checked": "2026-12-21"
+  },
+  "page72": {
+    "title": "Global Software Development - Studying at Fulda University of Applied Sciences",
+    "url": "https://www.hs-fulda.de/en/studyprogramme/global-software-development-msc",
+    "checked": "2026-12-21"
+  },
+  "page74": {
+    "title": "Applied Computer Science - internationales Master-Studium",
+    "url": "https://www.hs-schmalkalden.de/en/studying/programmes/master-degree-courses/applied-computer-science-msc",
+    "checked": "2026-12-21"
+  },
+  "page79": {
+    "title": "Master’s in Artificial Intelligence: AI in Applications | Hochschule Mittweida",
+    "url": "https://www.hs-mittweida.de/en/studying/course-offerings/master-ai-in-applications/",
+    "checked": "2026-12-21"
+  },
+  "page8": {
+    "title": "Agrobioinformatics (M.Sc.) — JLU Gießen",
+    "url": "https://www.uni-giessen.de/de/studium/studienangebot/master/agrobioinformatics/index",
+    "checked": "2026-12-21"
+  },
+  "page9": {
+    "title": "Applied Data Science (M.Sc.) - Georg-August-Universität Göttingen",
+    "url": "https://www2.uni-goettingen.de/en/643211.html",
+    "checked": "2026-12-21"
+  },
+  "page93": {
+    "title": "Artificial Intelligence, Master of Science (M.Sc.) - - BTU Cottbus-Senftenberg",
+    "url": "https://www.b-tu.de/en/artificial-intelligence-ms/",
+    "checked": "2026-12-21"
+  },
+  "page97": {
+    "title": "Data Science (M.Sc.): BHT Berlin",
+    "url": "https://www.bht-berlin.de/en/m-ds",
+    "checked": "2026-12-21"
+  },
+  "pguide": {
+    "title": "Apply for a degree programme - University of Passau",
+    "url": "https://www.uni-passau.de/en/apply",
+    "checked": "2026-12-21"
+  },
+  "r0": {
+    "title": "Master Of Computer Science – Fakultät für Informatik – Ruhr-Universität Bochum",
+    "url": "https://informatik.rub.de/en/studies/application/msc-cs/",
+    "checked": "2026-12-21"
+  },
+  "r1": {
+    "title": "M.Sc. Application TUK-CS",
+    "url": "https://applymsc.cs.rptu.de/",
+    "checked": "2026-12-21"
+  },
+  "r10": {
+    "title": "Access requirements and application Autonomous Systems (M.Sc.) | Hochschule Bonn-Rhein-Sieg (H-BRS)",
+    "url": "https://www.h-brs.de/en/inf/admission-application-master-autonomous-systems",
+    "checked": "2026-12-21"
+  },
+  "r12": {
+    "title": "Computer Science (M.Sc.) | Universität des Saarlandes",
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/informatics.html",
+    "checked": "2026-12-21"
+  },
+  "r13": {
+    "title": "M.Sc. Computer Science - University of Passau",
+    "url": "https://www.uni-passau.de/en/msc-computer-science",
+    "checked": "2026-12-21"
+  },
+  "r14": {
+    "title": "Software Engineering Master - University of Hildesheim",
+    "url": "https://www.uni-hildesheim.de/en/software-systems-engineering-sse/teaching/software-engineering-master/",
+    "checked": "2026-12-21"
+  },
+  "r16": {
+    "title": "Master Studiengang Artificial Intelligence | University Lübeck",
+    "url": "https://www2.uni-luebeck.de/en/studium/informatik-und-mathematik/artificial-intelligence/master-studiengang-artificial-intelligence/",
+    "checked": "2026-12-21"
+  },
+  "r2": {
+    "title": "Application",
+    "url": "https://www.tu-braunschweig.de/cse/apply?lang=en",
+    "checked": "2026-12-21"
+  },
+  "r4": {
+    "title": "Hochschule Konstanz: Admission",
+    "url": "https://www.htwg-konstanz.de/en/master/applied-ai-transformation-management/admission",
+    "checked": "2026-12-21"
+  },
+  "r5": {
+    "title": "Bewerbungszeiträume für Master- und PhD-Studiengänge | FAU",
+    "url": "https://www.fau.de/studium/bewerbung-und-zulassung/bewerbung-masterstudium/bewerbungszeitraeume-fuer-master-und-phd-studiengaenge/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "r7": {
+    "title": "Management & Data Science (Masters programme) | Leuphana",
+    "url": "https://www.leuphana.de/en/graduate-school/masters-programmes/management-data-science.html",
+    "checked": "2026-12-21"
+  },
+  "r8": {
+    "title": "Prospective Students • Master Program Data Science • Department of Mathematics and Computer Science",
+    "url": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html",
+    "checked": "2026-12-21"
+  },
+  "rptulang": {
+    "title": "RPTU • Proof of English proficiency",
+    "url": "https://applymsc.cs.rptu.de/english_proficiency",
+    "checked": "2026-12-21"
+  },
+  "rptureg": {
+    "title": "M.Sc. Application TUK-CS: Application/Login",
+    "url": "https://applymsc.cs.rptu.de/applicant",
+    "checked": "2026-12-21"
+  },
+  "schp": {
+    "title": "Weiterleitung",
+    "url": "https://hisinone.hs-schmalkalden.de/qisserver/HSM/appmaen",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "sg": {
+    "title": "Application Guide - Saarland Informatics Campus",
+    "url": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/",
+    "checked": "2026-12-21"
+  },
+  "sheet": {
+    "title": "Scientific Check Sheet form",
+    "url": "https://www.csis.uni-wuppertal.de/fileadmin/mathe/csis/Application/Scientific_Check_Sheet_Form_2023.pdf",
+    "checked": "2026-12-21"
+  },
+  "sportal": {
+    "title": "Masterhorst – Apply to Saarland University CS Programs",
+    "url": "https://apply.cs.uni-saarland.de/",
+    "checked": "2026-12-21"
+  },
+  "tu": {
+    "title": "TUconnect - Ihr Hochschulportal an der TU Braunschweig - TU Braunschweig - Campusmanagement",
+    "url": "https://connect.tu-braunschweig.de/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces?init=y&noDBAction=y&page=Bewerber%2Ainnen",
+    "checked": "2026-12-21"
+  },
+  "tucan": {
+    "title": "Technische Universität Darmstadt",
+    "url": "https://www.tucan.tu-darmstadt.de/",
+    "checked": "2026-12-21"
+  },
+  "tudaguide": {
+    "title": "Application – Computer Science – TU Darmstadt",
+    "url": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/bewerbung_1/bewerbung_2.en.jsp",
+    "checked": "2026-12-21"
+  },
+  "tudreg": {
+    "url": "https://sport.kmst.tu-dortmund.de/en/studies/degree-programs/master-data-science-in-sports-and-health/dssh-admission/registration-admission-master-data-science/",
+    "title": "TU Dortmund · Registration Admission Master Data Science",
+    "checked": "2026-12-21"
+  },
+  "typ0": {
+    "title": "Impressum - Universität Passau",
+    "url": "https://www.uni-passau.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ1": {
+    "title": "Impressum - Universität Hildesheim",
+    "url": "https://www.uni-hildesheim.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ10": {
+    "title": "Impressum – Newsletter der Universität Göttingen",
+    "url": "https://news.uni-goettingen.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ11": {
+    "title": "Betriebssysteme",
+    "url": "https://www.inf.fu-berlin.de/lehre/WS11/OS/impressum.htm",
+    "checked": "2026-12-21"
+  },
+  "typ12": {
+    "title": "Impressum — Universität Bonn",
+    "url": "https://www.uni-bonn.de/de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ13": {
+    "title": "Impressum - lfo - TU Dortmund",
+    "url": "https://lfo.mb.tu-dortmund.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ14": {
+    "title": "Impressum – Arbeitskreis Hochgebirge",
+    "url": "https://ak-hochgebirge.geo.uni-augsburg.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ16": {
+    "title": "Impressum – Was steckt dahinter? – TU Darmstadt",
+    "url": "https://www.tu-darmstadt.de/was-steckt-dahinter/impressum.de.jsp",
+    "checked": "2026-12-21"
+  },
+  "typ17": {
+    "title": "Bauhaus-Universität Weimar: Impressum",
+    "url": "https://www.uni-weimar.de/de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ2": {
+    "title": "Impressum | Universität des Saarlandes",
+    "url": "https://www.uni-saarland.de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ22": {
+    "title": "Impressum : UHH : Universität Hamburg",
+    "url": "https://www.uni-hamburg.de/de/impressum.html",
+    "checked": "2026-12-21"
+  },
+  "typ23": {
+    "title": "Impressum | WueCampus",
+    "url": "https://wuecampus.uni-wuerzburg.de/moodle/theme/boost_union/pages/imprint.php?lang=es",
+    "checked": "2026-12-21"
+  },
+  "typ24": {
+    "title": "Impressum | Universität Mannheim",
+    "url": "https://www.uni-mannheim.de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ25": {
+    "title": "Impressum",
+    "url": "https://www.uni-muenster.de/Safir/impressum.shtml",
+    "checked": "2026-12-21"
+  },
+  "typ26": {
+    "title": "Impressum: Institute of Virology and Cell Biology",
+    "url": "https://www.vuz.uni-luebeck.de/service/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ28": {
+    "title": "Impressum | Universität Koblenz",
+    "url": "https://www.uni-koblenz.de/de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ3": {
+    "title": "Impress",
+    "url": "https://www.geographie.rub.de/impressum.html.en",
+    "checked": "2026-12-21"
+  },
+  "typ35": {
+    "title": "Impressum - FB14BAU - Uni Kassel",
+    "url": "https://www.uni-kassel.de/fb14bau/rechtliches/impressum.html",
+    "checked": "2026-12-21"
+  },
+  "typ4": {
+    "title": "Impressum - RPTU Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+    "url": "https://rptu.de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ44": {
+    "title": "Impressum und Datenschutz – ReKIS",
+    "url": "https://rekis.hydro.tu-dresden.de/startseite/impressum_datenschutz/",
+    "checked": "2026-12-21"
+  },
+  "typ47": {
+    "title": "Impressum | Technische Universität Ilmenau",
+    "url": "https://www.tu-ilmenau.de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ48": {
+    "title": "Impressum",
+    "url": "https://www.fau.de/impressum/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "typ5": {
+    "title": "Impressum",
+    "url": "https://www.tu-braunschweig.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ52": {
+    "title": "Impressum - HSRW",
+    "url": "https://www.hochschule-rhein-waal.de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ58": {
+    "title": "Impressum :: BITS | Behörden-IT-Sicherheitstraining",
+    "url": "https://it-sicherheit.hs-fulda.de/bits/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ59": {
+    "title": "Impressum",
+    "url": "https://www.hs-schmalkalden.de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ6": {
+    "title": "IMPRESSUM - Service Innovation Campus",
+    "url": "https://sic.htwg-konstanz.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ62": {
+    "title": "Impressum der Hochschule Mittweida | Hochschule Mittweida",
+    "url": "https://www.hs-mittweida.de/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ66": {
+    "title": "Impressum - CANSpiN - Universität Rostock",
+    "url": "https://www.canspin.uni-rostock.de/footer/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ7": {
+    "title": "Impressum | Hochschule Bonn-Rhein-Sieg (H-BRS)",
+    "url": "https://www.h-brs.de/de/kum/impressum",
+    "checked": "2026-12-21"
+  },
+  "typ79": {
+    "title": "Impressum",
+    "url": "https://www.uni-wuppertal.de/de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ8": {
+    "title": "Impressum | Leuphana",
+    "url": "https://www.leuphana.de/impressum.html",
+    "checked": "2026-12-21"
+  },
+  "typ80": {
+    "title": "Impressum - Brandenburgische Technische Universität Cottbus - Senftenberg",
+    "url": "https://www.b-tu.de/myBTU/pages/cs/sys/portal/imprint/imprint.faces?navigationPosition=link_impressum&recordRequest=true",
+    "checked": "2026-12-21"
+  },
+  "typ83": {
+    "title": "Impressum | iisy",
+    "url": "https://hildebrand.bht-berlin.de/impressum/",
+    "checked": "2026-12-21"
+  },
+  "typ9": {
+    "title": "Impressum — JLU Gießen",
+    "url": "https://www.uni-giessen.de/de/ueber-uns/impressum",
+    "checked": "2026-12-21"
+  },
+  "wa": {
+    "title": "Requirements",
+    "url": "https://csis.uni-wuppertal.de/en/application/requirements/",
+    "checked": "2026-12-21"
+  },
+  "wb": {
+    "title": "Application Procedure",
+    "url": "https://csis.uni-wuppertal.de/en/application/application-procedure",
+    "checked": "2026-12-21"
+  },
+  "wc": {
+    "title": "Application",
+    "url": "https://csis.uni-wuppertal.de/en/application/",
+    "checked": "2026-12-21"
+  },
+  "x0": {
+    "title": "Tuition fees for students from non-EU countries | FAU",
+    "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+    "checked": "2026-12-21",
+    "manual": true
+  },
+  "x1": {
+    "title": "Data Analytics (M.Sc.) - University of Hildesheim",
+    "url": "https://www.uni-hildesheim.de/en/studium/studieninteressierte/studiengaenge/masterstudium/data-analytics-msc/",
+    "checked": "2026-12-21"
+  },
+  "x10": {
+    "title": "Data Science in Sports and Health - Master of Science (M.Sc.) - TU Dortmund",
+    "url": "https://www.tu-dortmund.de/en/students/degree-programs/master/data-science-in-sports-and-health-926/",
+    "checked": "2026-12-21"
+  },
+  "x11": {
+    "title": "Mein Portal - campo.fau.de",
+    "url": "https://campo.fau.de/",
+    "checked": "2026-12-21"
+  },
+  "x12": {
+    "title": "RUB CS",
+    "url": "https://apply.cs.rub.de/",
+    "checked": "2026-12-21"
+  },
+  "x13": {
+    "title": "Pay & submit | uni-assist",
+    "url": "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/",
+    "checked": "2026-12-21"
+  },
+  "x2": {
+    "title": "DSSH Admission - Sport - TU Dortmund",
+    "url": "https://sport.kmst.tu-dortmund.de/en/studies/degree-programs/master-data-science-in-sports-and-health/dssh-admission/",
+    "checked": "2026-12-21"
+  },
+  "x3": {
+    "title": "M.Sc. Artificial Intelligence Engineering • English-taught master's • University of Passau - University of Passau",
+    "url": "https://www.uni-passau.de/en/msc-ai-eng",
+    "checked": "2026-12-21"
+  },
+  "x4": {
+    "title": "Bauhaus-Universität Weimar: Degree programme Computer Science for Digital Media with a Master of Science (M.Sc.) graduation",
+    "url": "https://www.uni-weimar.de/en/studies/degree-programmes/computer-science-for-digital-media-msc/",
+    "checked": "2026-12-21"
+  },
+  "x5": {
+    "title": "Master Data Science and Artificial Intelligence : Department of Informatics : University of Hamburg",
+    "url": "https://www.inf.uni-hamburg.de/en/studies/master/dsai.html",
+    "checked": "2026-12-21"
+  },
+  "x7": {
+    "title": "Application for the Master's program — Institute of Computer Science",
+    "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application",
+    "checked": "2026-12-21"
+  },
+  "x8": {
+    "title": "Data Science and Artificial Intelligence (M.Sc.) | Universität des Saarlandes",
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/data-science.html",
+    "checked": "2026-12-21"
+  },
+  "x9": {
+    "title": "Cybersecurity (M.Sc.) | Universität des Saarlandes",
+    "url": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html",
+    "checked": "2026-12-21"
+  },
+  "xx0": {
+    "title": "FAQ Application M.Sc. Computer Science - University of Passau",
+    "url": "https://www.uni-passau.de/en/msc-computer-science/faq-application-msc-computer-science",
+    "checked": "2026-12-21"
+  },
+  "xx1": {
+    "title": "FAQ Application for M.Sc. Artificial Intelligence Engineering - University of Passau",
+    "url": "https://www.uni-passau.de/en/msc-ai-eng/faq-msc-aie",
+    "checked": "2026-12-21"
+  },
+  "xx2": {
+    "title": "Master application for international students – Hochschule Fulda",
+    "url": "https://www.hs-fulda.de/en/study/how-do-i-apply/application-with-international-transcripts-of-records/master",
+    "checked": "2026-12-21"
+  },
+  "xx6": {
+    "title": "Software Engineering (M.Sc.) - University of Hildesheim",
+    "url": "https://www.uni-hildesheim.de/en/studium/studieninteressierte/studiengaenge/masterstudium/software-engineering-msc/",
+    "checked": "2026-12-21"
+  },
+  "xx7": {
+    "title": "Hochschule Konstanz: Overview",
+    "url": "https://www.htwg-konstanz.de/en/master/applied-ai-transformation-management/overview",
+    "checked": "2026-12-21"
+  },
+  "xx8": {
+    "title": "Master Programs in English - RPTU Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+    "url": "https://rptu.de/international/master/prospective-students/master-programs/master-programs-in-english",
+    "checked": "2026-12-21"
+  },
+  "z1": {
+    "title": "CSiS",
+    "url": "https://csis.uni-wuppertal.de/en/?con=main_n.html",
+    "checked": "2026-12-21"
+  },
+  "z4": {
+    "title": "FAQ for Application and Enrolment in Master Cybersecurity and Entrepreneurial Cybersecurity - Saarland Informatics Campus",
+    "url": "https://saarland-informatics-campus.de/en/studium-studies/master-english/faq-cyber-application/",
+    "checked": "2026-12-21"
+  },
+  "z7": {
+    "title": "www.stine.uni-hamburg.de",
+    "url": "https://www.stine.uni-hamburg.de/",
+    "checked": "2026-12-21"
+  },
+  "z8": {
+    "title": "Application - Georg-August-Universität Göttingen",
+    "url": "https://www.uni-goettingen.de/en/application/642406.html",
+    "checked": "2026-12-21"
+  },
+  "z9": {
+    "title": "Applying",
+    "url": "https://mpmd.htw-berlin.de/applying",
+    "checked": "2026-12-21"
+  }
+}

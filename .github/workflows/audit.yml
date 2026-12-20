@@ -1,0 +1,23 @@
+name: Catalogue audit
+on:
+  schedule:
+    - cron: '21 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Daily check of deadlines in Berlin time
+        run: node scripts/audit.mjs >> "$GITHUB_STEP_SUMMARY"
+      - name: Monthly validation and production build
+        run: |
+          if [ "$(date -u +%d)" = "01" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+            npm ci
+            npm run build
+          fi

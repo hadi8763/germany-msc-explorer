@@ -1,0 +1,510 @@
+{
+  "bonnd": {
+    "hash": "d08582aeade894e73e08f48a85b6062554765c75d8049a82af0ab55e8b5f1675",
+    "final": "https://www.informatik.uni-bonn.de/en/studies/examination-office/deadlines-at-a-glance"
+  },
+  "page11": {
+    "hash": "c8ea122b1fe80c48051f87af4598b9562f8e36c8892b72d2854c61a600c1effa",
+    "final": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-artificial-intelligence"
+  },
+  "page12": {
+    "hash": "456d6f758cad9118b9061d226961c07d0afe42f189951066192f0775d4c80608",
+    "final": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-computer-science"
+  },
+  "page128": {
+    "hash": "75f57c81ecae3729a7f32c94fe7734a2087d0a9943370e97442d66f216cb0877",
+    "final": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-cyber-security"
+  },
+  "x7": {
+    "hash": "74d74a797df4bbb53971f0064aa736ee50041d2bc296f0a1c795aeb01b156599",
+    "final": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-program-application"
+  },
+  "bonnportal": {
+    "hash": "3c1f36adebe3faacefdbf310cb838efd0ddf04ca427913fe0eb345dd95cab914",
+    "final": "https://basis.uni-bonn.de/"
+  },
+  "f12": {
+    "hash": "962cbd056e38b697e527147925978bbdae37804ccfbdf22852341cbb65951633",
+    "final": "https://www.cs.rptu.de/en/studium/studiengaenge/bm-inf/"
+  },
+  "f9": {
+    "hash": "8b8985dcb32f854dc8cb4684654b4cc24ebf50be723afed9e7364357a24a89dc",
+    "final": "https://www.h-brs.de/en/spz/english-language-certificates"
+  },
+  "r10": {
+    "hash": "a901d483e3698174bd5ab63338c4a85b2c344d74be6ecdba0840157f118b778e",
+    "final": "https://www.h-brs.de/en/inf/admission-application-master-autonomous-systems"
+  },
+  "typ7": {
+    "hash": "2a2a2f41d80eefb41723d9b67ae37b4f4d5b61afddf179e83299de728e8b4c93",
+    "final": "https://www.h-brs.de/de/kum/impressum"
+  },
+  "gl": {
+    "hash": "f6bd0113ba17caa31a2a6600894b3860c01db720be2c782e85dceddffc400902",
+    "final": "https://www.uni-goettingen.de/en/630842.html"
+  },
+  "z8": {
+    "hash": "cd3150ff240c5b297f75e49c8292ed324053c3007823b69d11fa5a850c22050d",
+    "final": "https://www.uni-goettingen.de/en/application/642406.html"
+  },
+  "hil": {
+    "hash": "ea46260c211dbdfc8a18c696c1c2b07f16185f5bdb17f1f491716c8c801924eb",
+    "final": "https://www.ismll.uni-hildesheim.de/apply/"
+  },
+  "htwg": {
+    "hash": "943b6af740de4dac2239542c0b6ddb11e0e2bc51b21b228071d1a17e408f3c24",
+    "final": "https://www.htwg-konstanz.de/studium/studienkolleg-der-htwg-konstanz/zeugnisanerkennung/anerkennung"
+  },
+  "r4": {
+    "hash": "5f7ed1d590ca52b2a1f5440663d58c82101b06fdcaaa1e00c1d6dddfee7082c8",
+    "final": "https://www.htwg-konstanz.de/en/master/applied-ai-transformation-management/admission"
+  },
+  "htwp": {
+    "hash": "bcaef862551c9363ce75b9fc399a0f3390b651b3a26da913e92b5cb7b068ca21",
+    "final": "https://mpmd.htw-berlin.de/applying/mpmd-application-form"
+  },
+  "z9": {
+    "hash": "5a81ec5b9fe5b49de867e8c094753ba406d32272a142f10423efa3c84a40a933",
+    "final": "https://mpmd.htw-berlin.de/applying"
+  },
+  "page10": {
+    "hash": "e48dcce835927a3f042351e92ceac99d636393bac57efb8d5e9dfde567afdb49",
+    "final": "https://www.fu-berlin.de/en/studium/studienangebot/master/data-science/index.html"
+  },
+  "page13": {
+    "hash": "73d115021ba6d182e1a52d89ab6ad880e5ca458cc6983ae008cc0405e332b08d",
+    "final": "https://statistik.tu-dortmund.de/en/studies/degrees/data-science-msc/?tabindex=1"
+  },
+  "page6": {
+    "hash": "ea27b31798f1de815fb3a485ae90169bfe56efa20beba9e5bb5e5cd1da3a63b1",
+    "final": "https://www.leuphana.de/en/graduate-school/masters-programmes/management-data-science/admission-and-requirements.html"
+  },
+  "r7": {
+    "hash": "8e9594da27e1869ff4c7092d49fd9be0bd0ad84a8b8da4eb08fc35a87a2dbf0c",
+    "final": "https://www.leuphana.de/en/graduate-school/masters-programmes/management-data-science.html"
+  },
+  "typ8": {
+    "hash": "029ed9c560c187e4630817279dc76d9e85f4092cd525b2523211baca7ca8f293",
+    "final": "https://www.leuphana.de/impressum.html"
+  },
+  "page61": {
+    "hash": "823c017025af74ae01668feaf2a045067b586584d80e06adf2ccf7ec6ee80915",
+    "final": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/communications-and-signal-processing-msc"
+  },
+  "typ47": {
+    "hash": "1c055b12615335b5406662ef26cc7c2a8ad09b173b8d424d2b178f9f08ab421f",
+    "final": "https://www.tu-ilmenau.de/impressum"
+  },
+  "page72": {
+    "hash": "a9c6a6fb6cb1b1ded16e84addfd0c28d789af8c3c9eb27905748f6a9faa1bf5e",
+    "final": "https://www.hs-fulda.de/en/studyprogramme/global-software-development-msc"
+  },
+  "page79": {
+    "hash": "eea6391c33ffca064d12d0b4822179409bd70f2c679ca33808014f15632cbd6c",
+    "final": "https://www.hs-mittweida.de/en/studying/course-offerings/master-ai-in-applications/"
+  },
+  "typ62": {
+    "hash": "6c65087ce394f15c21f2a454ecc6886d160329d2cf7b0eaaca0c9b0199e3eba3",
+    "final": "https://www.hs-mittweida.de/impressum"
+  },
+  "page8": {
+    "hash": "92b6b3920201a6c14c8d9bef6be2c48b21ee28e7d3210227ce7870fa154c8547",
+    "final": "https://www.uni-giessen.de/de/studium/studienangebot/master/agrobioinformatics/index"
+  },
+  "typ9": {
+    "hash": "15c82e6857159714caa9ac32fed33eebb95dfbc623ca59844eeb1c45588b9979",
+    "final": "https://www.uni-giessen.de/de/ueber-uns/impressum"
+  },
+  "page9": {
+    "hash": "154fc884174be3670d7cea42b3509ed30a8cac913189b31776db0cfe77a7218b",
+    "final": "https://www2.uni-goettingen.de/en/643211.html"
+  },
+  "r0": {
+    "hash": "e304ffe137fc4d4a6f406a1a0cfd5568566f8885657a1d49083b523ccb145094",
+    "final": "https://informatik.rub.de/en/studies/application/msc-cs/"
+  },
+  "r1": {
+    "hash": "2c5e3990946107e0c174db3132fb6e176913429163c6d9cc4f511a65e1fe3481",
+    "final": "https://applymsc.cs.rptu.de/"
+  },
+  "rptulang": {
+    "hash": "3288f386805b341e0baa1ff087383712a2c822346a0933d29b2b19fc5f9e9736",
+    "final": "https://applymsc.cs.rptu.de/english_proficiency/"
+  },
+  "rptureg": {
+    "hash": "2732a126e6f0bb3c4d638a532856330c387e18d71fdadb45faf0f6320405dcfb",
+    "final": "https://applymsc.cs.rptu.de/applicant/"
+  },
+  "r12": {
+    "hash": "b9ed65e9ac0683c759177bfbdad7ccd0f51433ab5616f3a596ecbe9da8555ccf",
+    "final": "https://www.uni-saarland.de/en/study/programmes/master/informatics.html"
+  },
+  "typ2": {
+    "hash": "b3d0b3404176cf8fe69d2fc12f86e907d9082d218d246035906371befcc76424",
+    "final": "https://www.uni-saarland.de/impressum"
+  },
+  "x8": {
+    "hash": "ee4a6d066ac7728073a74fd389fc561042673f164b3ecacdfe58c04159d15dea",
+    "final": "https://www.uni-saarland.de/en/study/programmes/master/data-science.html"
+  },
+  "x9": {
+    "hash": "642dbd471535b5646bf97439e165877d05a620715796c1910f5fc1bba0b9629d",
+    "final": "https://www.uni-saarland.de/en/study/programmes/master/cybersecurity.html"
+  },
+  "r13": {
+    "hash": "ce644a24db5a091f354c845583f24cffbe8a2bf64b867af5e64435973486e02b",
+    "final": "https://www.uni-passau.de/en/msc-computer-science"
+  },
+  "typ0": {
+    "hash": "b7162020bccae56b22697c233cc2dd8064e2e3db02135c513d752836fba6a724",
+    "final": "https://www.uni-passau.de/impressum/"
+  },
+  "x3": {
+    "hash": "4850a4994696f1d39af7c5276a22a20dd2144e00190be65ebc36d05b0ce24d3a",
+    "final": "https://www.uni-passau.de/en/msc-ai-eng"
+  },
+  "r14": {
+    "hash": "47cbe36b789eb59b8c98c93c16314ad52e32f72c6aa3e6dbbf413113a306367d",
+    "final": "https://www.uni-hildesheim.de/en/software-systems-engineering-sse/teaching/software-engineering-master/"
+  },
+  "typ1": {
+    "hash": "38cf629b0aae8ac3430c59b4917715c2985d7716720ccf06a45de6452d8df89b",
+    "final": "https://www.uni-hildesheim.de/impressum/"
+  },
+  "x1": {
+    "hash": "9b5b045623476d380cf748d0461fc4ada1b3ad2a581db86fdbb92516c090e2ee",
+    "final": "https://www.uni-hildesheim.de/en/studium/studieninteressierte/studiengaenge/masterstudium/data-analytics-msc/"
+  },
+  "r16": {
+    "hash": "ff6ada34af26ccbdf703ff9d41e1ee5e6cb55ff72dd22b7b0be8fe90db6449c4",
+    "final": "https://www2.uni-luebeck.de/en/studium/informatik-und-mathematik/artificial-intelligence/master-studiengang-artificial-intelligence/"
+  },
+  "r2": {
+    "hash": "b44e7c5fc95a6b94f4bce61279cbac9b8a0e0b63dfd4b63e2e72994094953116",
+    "final": "https://www.tu-braunschweig.de/cse/apply?lang=en"
+  },
+  "typ5": {
+    "hash": "5b5036e76ecda6b43ec51b3fd3da3a1e05dd3d67ac7cdc909b402c8b4ec0ae30",
+    "final": "https://www.tu-braunschweig.de/impressum/"
+  },
+  "r8": {
+    "hash": "b3338fca771b121d28a1fa5d5695d9191665bab565525367a7b78b922cc7db02",
+    "final": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html"
+  },
+  "sg": {
+    "hash": "f5f05e3fd0b195c82addaf8dcc76ffa4f1e536693e75300b12c3d88267d64d1e",
+    "final": "https://saarland-informatics-campus.de/en/studium-studies/master-english/application-guide/"
+  },
+  "z4": {
+    "hash": "a0e159a657e3a96f81dba8a822f6586ac6e975423cd08cb3b99a865ca5a5ade5",
+    "final": "https://saarland-informatics-campus.de/en/studium-studies/master-english/faq-cyber-application/"
+  },
+  "sportal": {
+    "hash": "5bb955f08e1c3f94c5c09f2d29c8f10fdf83c4d00850d49d459b164788038c51",
+    "final": "https://apply.cs.uni-saarland.de/"
+  },
+  "tu": {
+    "hash": "86c1233248e013fa2f8ef4d8acba2f47e843b69dbe31a144694a018ae02e1540",
+    "final": "https://connect.tu-braunschweig.de/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces?init=y&noDBAction=y&page=Bewerber%2Ainnen"
+  },
+  "typ10": {
+    "hash": "2a28c26eff9d37a4d90a28b0c07f1aec598c727daeeb7fddab1a058be27cae1e",
+    "final": "https://news.uni-goettingen.de/impressum/"
+  },
+  "typ11": {
+    "hash": "d7b03fa49e5f7c4f77b9c168b39871d4bc34776f21cc8a1bfa2684eeba66d48f",
+    "final": "https://www.inf.fu-berlin.de/lehre/WS11/OS/impressum.htm"
+  },
+  "typ12": {
+    "hash": "ba05a4a6dcc0419ba5db45d276ded2d419d9b68be244ad3a573949d6d6617eeb",
+    "final": "https://www.uni-bonn.de/de/impressum"
+  },
+  "typ13": {
+    "hash": "bcd38b1e8f2aed875cfbaf251ab45bd3e24ae4dacaec73bb8fa952b7f3ac67dc",
+    "final": "https://lfo.mb.tu-dortmund.de/impressum/"
+  },
+  "typ17": {
+    "hash": "621e4e448432b8b29c2dd901ce393b4b077e52efd91ae74554fa9edd46c4827d",
+    "final": "https://www.uni-weimar.de/de/impressum/"
+  },
+  "x4": {
+    "hash": "2cf82adfaf779d072b600048f35fa5e8caf7c662cc70469547b5f9ad4fe14da7",
+    "final": "https://www.uni-weimar.de/en/studies/degree-programmes/computer-science-for-digital-media-msc/"
+  },
+  "typ22": {
+    "hash": "450a08836ddf2aeaa0031cedf996162555b893d2b804d481259a0490e93ecc04",
+    "final": "https://www.uni-hamburg.de/de/impressum.html"
+  },
+  "typ26": {
+    "hash": "117341dd0cd374d24ffab9409e985ac9ab9c3d32d2654d29bfac0907937b8bb5",
+    "final": "https://www.vuz.uni-luebeck.de/service/impressum/"
+  },
+  "typ3": {
+    "hash": "fb03a39aa23aa70dcff6eb86f07faf0ccaafd393dfc5805f1e4051d7a6a32940",
+    "final": "https://www.geographie.rub.de/impressum.html.en"
+  },
+  "typ4": {
+    "hash": "822e105f6a985f48a288605beb9299989d142e092092338703d1b4d69f8bf051",
+    "final": "https://rptu.de/impressum"
+  },
+  "typ58": {
+    "hash": "f9ef379ef17fa26fa86a87612dd2f90e346344b2d796edbab572eca913f876a5",
+    "final": "https://it-sicherheit.hs-fulda.de/bits/impressum/"
+  },
+  "typ6": {
+    "hash": "91e1ccf2109b418f5e58f748f2b282d926b6c3f04f64ca7a883ca8a32a4b61f4",
+    "final": "https://sic.htwg-konstanz.de/impressum/"
+  },
+  "typ79": {
+    "hash": "ce1d2785d575b74197174fbec128ae60acf76a3fb6793952b66b8e26315afcd9",
+    "final": "https://www.uni-wuppertal.de/de/impressum/"
+  },
+  "wa": {
+    "hash": "4b5de2fa5ab4db8cebff4f20221a31d01142bd40249b18fc1f040bcd9ccbbfbf",
+    "final": "https://csis.uni-wuppertal.de/en/application/requirements/"
+  },
+  "wb": {
+    "hash": "ce87413aff50fbf0baeba9ab2bc8b038d33a4e3be9833469b31e80182bc96ef4",
+    "final": "https://csis.uni-wuppertal.de/en/application/application-procedure"
+  },
+  "wc": {
+    "hash": "e16489cfab31a604823dbbdcf9f9dba3d58a56d97af8b7df166309278ea91c5d",
+    "final": "https://csis.uni-wuppertal.de/en/application/"
+  },
+  "z1": {
+    "hash": "94f01e4415072576f7a30bdd0d80f0d722b41f1bbf378b0876c9095104e9c1ed",
+    "final": "https://csis.uni-wuppertal.de/en/?con=main_n.html"
+  },
+  "x10": {
+    "hash": "8b92cf511e2d4e25d4ec037f313963e13428018bf284e556c2c073fc589c0029",
+    "final": "https://www.tu-dortmund.de/en/students/degree-programs/master/data-science-in-sports-and-health-926/"
+  },
+  "x11": {
+    "hash": "62ca330e07c30de4a419bddada2ae80c7bd69c9bd0bf588f7ee7633192df55b1",
+    "final": "https://www.campo.fau.de/qisserver/pages/cs/sys/portal/hisinoneStartPage.faces"
+  },
+  "x12": {
+    "hash": "54606482c7eab0081d0533bbf79975fdde97a2b1e8bc316233db0ce3099f007d",
+    "final": "https://apply.cs.rub.de/"
+  },
+  "x13": {
+    "hash": "f5fbdf76ac6bbbcccb90b0ce6ce6dbfa9f2019342ec3815cf08fb13bc9fb2eb5",
+    "final": "https://www.uni-assist.de/en/how-to-apply/apply-online/pay-submit/"
+  },
+  "x2": {
+    "hash": "d6c2f2efd5d5adcd119970010ddd15946cf3a2b2e9ba23364e0d29e05da7af98",
+    "final": "https://sport.kmst.tu-dortmund.de/en/studies/degree-programs/master-data-science-in-sports-and-health/dssh-admission/"
+  },
+  "x5": {
+    "hash": "7ecf0e4f0319bfb42a1d53c1e824749404a53a2c94259471503d185a45e5a6c9",
+    "final": "https://www.inf.uni-hamburg.de/en/studies/master/dsai.html"
+  },
+  "z7": {
+    "hash": "027acc94a46a36d912472f554b3bf29c78a3940c698e8243a25dcf498100dea2",
+    "final": "https://www.stine.uni-hamburg.de/"
+  },
+  "bhtg": {
+    "hash": "afc04802d91c594d50b05ae57dc5203fa08eb24c38104eb230181862a8853adf",
+    "final": "https://studiengang.bht-berlin.de/en/ds-master/admission-application"
+  },
+  "engpass": {
+    "hash": "3b35ab420ccb840e7c840852da9e17a0f408d21254052d8fe3fd3ffebaa397cc",
+    "final": "https://www.uni-passau.de/en/apply/requirements-for-study/english"
+  },
+  "pguide": {
+    "hash": "751969ef23a158bfad9a08b3555ec7fcfcd9a3efeaac0e5f1a8bcf996a8c2f50",
+    "final": "https://www.uni-passau.de/en/apply"
+  },
+  "xx0": {
+    "hash": "055c2b93e409c9d2e643fa06fb6e24e881fc41e95dea207638581f6071a0e78e",
+    "final": "https://www.uni-passau.de/en/msc-computer-science/faq-application-msc-computer-science"
+  },
+  "xx1": {
+    "hash": "756d9e3af39a17bbd71b9cb8c9fbba5d94dd9f7f21ffea4f41665ec9ef943a58",
+    "final": "https://www.uni-passau.de/en/msc-ai-eng/faq-msc-aie"
+  },
+  "f0": {
+    "hash": "a15a9e17968af5a04c1d0dc7eec4f81456a4cf8670a173fa82a4898052c0e54f",
+    "final": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/fees-for-applications-from-non-eu-states/"
+  },
+  "f4": {
+    "hash": "a15a9e17968af5a04c1d0dc7eec4f81456a4cf8670a173fa82a4898052c0e54f",
+    "final": "https://www.fau.eu/degree-program/computational-engineering-ce-m-sc/"
+  },
+  "kobguide": {
+    "hash": "8f1fd470c337cb5b9e4000d0ee21960e49f5b5293102ef473850e90589507487",
+    "final": "https://www.uni-koblenz.de/en/international-relations-office/incomings/degree-seeking-students/apply-now"
+  },
+  "page35": {
+    "hash": "b2beddbb2ad8243f4b76d247f3e6cb1ebd9017bb812e067074364e9e4accb0f7",
+    "final": "https://www.uni-koblenz.de/en/degree-programs/web-and-data-science-msc"
+  },
+  "typ28": {
+    "hash": "87b831443ecf0cfb30699eabc5cff03872cb46033ca0b557935bba938838e675",
+    "final": "https://www.uni-koblenz.de/de/impressum/"
+  },
+  "page131": {
+    "hash": "90e09202d8e27d2867b16f37a6f17be0b5b8510ce17b3bce830b5bda66cd2e92",
+    "final": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/itsecurity_msc.en.jsp"
+  },
+  "page19": {
+    "hash": "b1fda42a250852db050f4289e5452a888e9fa1946ce21e3b40dc37bd81cd2fc8",
+    "final": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/computer_science_msc.en.jsp"
+  },
+  "page20": {
+    "hash": "51f4df65b76e4726865911d08012acd9015d16d7457a04c2c8f6220aa90dee84",
+    "final": "https://www.informatik.tu-darmstadt.de/studium_fb20/im_studium/studiengaenge_liste/aim_msc.en.jsp"
+  },
+  "tudaguide": {
+    "hash": "32cc89e5864b57ff5ebf2e075cf55ebb889cd0fe2c1c19072749db15e86a423d",
+    "final": "https://www.informatik.tu-darmstadt.de/studium_fb20/vor_dem_studium/bewerbung_1/bewerbung_2.en.jsp"
+  },
+  "page17": {
+    "hash": "af399d0d828f077cfd5b31047b3959df585a9e17b0036b8bf810b53dcb9116c2",
+    "final": "https://www.uni-augsburg.de/en/studium/studienangebot/uebersicht/data-science-msc/"
+  },
+  "page174": {
+    "hash": "b48d2fc84b33db67ffb56df378a452a0640df901f2124e20b10ee6e863ff92ef",
+    "final": "https://www.hochschule-rhein-waal.de/en/usability-engineering-msc"
+  },
+  "typ52": {
+    "hash": "cfc18f5cfc431b69a6084bf20711478060abd61a027bc384c30b8dbef49abea7",
+    "final": "https://www.hochschule-rhein-waal.de/impressum"
+  },
+  "page191": {
+    "hash": "54dc7d6a639756192758e99b1a5a86cd21824e58059682943f974d590c56cd1d",
+    "final": "https://www.uni-rostock.de/computer-science-international-master/"
+  },
+  "page203": {
+    "hash": "5286bd06cbb1e21222e8eb022356e06724b553b47f8616956594b08db67d8080",
+    "final": "https://www.b-tu.de/en/cybersecurity-ms"
+  },
+  "page93": {
+    "hash": "a67944ffcf787a050b586bff9a047e37fd73c2d1a12caa6c6a015223299a8153",
+    "final": "https://www.b-tu.de/en/artificial-intelligence-ms/"
+  },
+  "typ80": {
+    "hash": "b41ff95c8849ea29595fc5ae55403736247a7ef30a04d6363660ed1f427167f9",
+    "final": "https://www.b-tu.de/myBTU/pages/cs/sys/portal/imprint/imprint.faces?navigationPosition=link_impressum&recordRequest=true"
+  },
+  "page26": {
+    "hash": "877fe0dae4324839ee21323331613e14aa7ebbc25bcc453acbedc91b89d9ac3e",
+    "final": "https://www.informatik.uni-wuerzburg.de/en/studium/studiengaenge/master-artificial-intelligence-extended-reality/"
+  },
+  "page27": {
+    "hash": "ae67cc139c1f315e0c7a66274bf55191d83902ac1739b31cf9b36b57c98ae468",
+    "final": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-data-science"
+  },
+  "typ24": {
+    "hash": "3d02b831465fa310c5f05fed21e38a15d1ad37778911045f6b3393736232a03e",
+    "final": "https://www.uni-mannheim.de/impressum"
+  },
+  "page29": {
+    "hash": "781ceb47c130e88572062ccd6760650c18557b0d1e38561bdb4844d435741c46",
+    "final": "https://www.wi.uni-muenster.de/prospective-students/our-courses-study/master-science-information-systems"
+  },
+  "page43": {
+    "hash": "9382315c07424151df6802508d49c76044866f2d4438957225c313c6696a3f24",
+    "final": "https://www.uni-kassel.de/uni/en/study/artificial-intelligence-and-data-science-master.html?cHash=54ab0f271effd0d1b898f322475e0395&search-q=the0%22XOR%28if%28now%28%29%3Dsysdate%28%29%2Csleep%2815%29%2C0%29%29XOR%22Z&search-url=https%3A%2F%2Fwww.bing.com%2Fsearch%3Fq%3D_SWORD_+site%3Auni-kassel.de"
+  },
+  "typ35": {
+    "hash": "4ee5c7934236124131ce3d26e24911368b9aee4929ed254df28c00fa308d2d84",
+    "final": "https://www.uni-kassel.de/fb14bau/rechtliches/impressum.html"
+  },
+  "page57": {
+    "hash": "906bd08745c549527dbd8127b25605663b17bb0acbc7bbe60ef162cadcd3f0f4",
+    "final": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=73&set_language=en%29%E3%81%AE%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E3%80%81%E5%AD%A6%E7%BF%92%E8%A6%81%E4%BB%B6%E3%81%AE%E3%83%9A%E3%83%BC%E3%82%B8%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%E6%9C%80%E3%82%82%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%93%E3%81%A8%E3%81%AB%E3%80%81%E6%9C%80%E6%96%B0%E3%81%AE%E8%A9%95%E4%BE%A1%E8%A6%8F%E5%89%87"
+  },
+  "page74": {
+    "hash": "a91e08afec11831f37c9b90e6e3ff249a27387cfa2ffd93e838d4c63b934bbfd",
+    "final": "https://www.hs-schmalkalden.de/en/studying/programmes/master-degree-courses/applied-computer-science-msc"
+  },
+  "typ59": {
+    "hash": "b7065ed1727b68aa61d3b28cdde5e26ebcfe9dbd5609de782408dd7c61db11d4",
+    "final": "https://www.hs-schmalkalden.de/impressum"
+  },
+  "page97": {
+    "hash": "e6f834a7dd252cc9efd1d275c391f9c6cdee3618a714dfbd41aa8eebf2540536",
+    "final": "https://www.bht-berlin.de/en/m-ds"
+  },
+  "sheet": {
+    "hash": "2a939c8204f89e722baa93b8881a393ec43c7d303a733d29048e27ec00639a01",
+    "final": "https://csis.uni-wuppertal.de/fileadmin/mathe/csis/Application/Scientific_Check_Sheet_Form_2023.pdf"
+  },
+  "tucan": {
+    "hash": "bd61fc6d87adcb9a4bdc10b6b8150efc94c84f6a172670e361778c557e0ddd5b",
+    "final": "https://www.tucan.tu-darmstadt.de/"
+  },
+  "tudreg": {
+    "hash": "1b549b36fb40945f74adab820e6bb51fa0caefea6c6767cf546cc9866b16a2a5",
+    "final": "https://sport.kmst.tu-dortmund.de/en/studies/degree-programs/master-data-science-in-sports-and-health/dssh-admission/registration-admission-master-data-science/"
+  },
+  "typ14": {
+    "hash": "a2349adbc0d38af332b80fea0318180c2a7f33147b1672f3626ab94d56d33f59",
+    "final": "https://ak-hochgebirge.geo.uni-augsburg.de/impressum/"
+  },
+  "typ16": {
+    "hash": "720058a8fb397c33e54ac06f3befe4ee8f616b5b595f5e004232d618107ac80d",
+    "final": "https://www.tu-darmstadt.de/was-steckt-dahinter/impressum.de.jsp"
+  },
+  "typ23": {
+    "hash": "9624c38bdb1ac61de8ca7938af02177788baac8fe2cb52137e4b4ddc96dfc9e9",
+    "final": "https://wuecampus.uni-wuerzburg.de/moodle/theme/boost_union/pages/imprint.php?lang=es"
+  },
+  "typ25": {
+    "hash": "fb1ba098e742c85b301c7abedd1d0d331ea62956dcc31efa7ee82ba7d31c4e89",
+    "final": "https://www.uni-muenster.de/Safir/impressum.shtml"
+  },
+  "typ44": {
+    "hash": "1f3b911f01a8889edbce8af4df2418c0b509109d6f80fe36096e5f96ed0cd62f",
+    "final": "https://rekis.de/startseite/impressum_datenschutz/"
+  },
+  "typ66": {
+    "hash": "1f72488086d7bffba627d01948a8564bdcdaf4f63efff5f631317edf8ed89d66",
+    "final": "https://www.canspin.uni-rostock.de/footer/impressum/"
+  },
+  "typ83": {
+    "hash": "ebff857da0494ddb6d895d4206bb017e7522707de5d2c1a59b1ee56da82a8068",
+    "final": "https://hildebrand.bht-berlin.de/impressum/"
+  },
+  "xx2": {
+    "hash": "dad017131d563c5afaeda53c9e4bb7ffc7e5ba5cd970f416f2aeb47ed049f763",
+    "final": "https://www.hs-fulda.de/en/study/how-do-i-apply/application-with-international-transcripts-of-records/master"
+  },
+  "xx6": {
+    "hash": "0a4d285bd988144b2e4fc0cce65c6ea8ed7bd5c611fd7ed7f78b58fa09945bbe",
+    "final": "https://www.uni-hildesheim.de/en/studium/studieninteressierte/studiengaenge/masterstudium/software-engineering-msc/"
+  },
+  "xx7": {
+    "hash": "94d74ffa59a0c5e1ae8ed92d1054578b1d2cf7e638b1aaeda41f75ad2dbe8793",
+    "final": "https://www.htwg-konstanz.de/en/master/applied-ai-transformation-management/overview"
+  },
+  "xx8": {
+    "hash": "14f1ca51792766749d0b47a4a92567d5009912d7343defc3057cb014cb1729fd",
+    "final": "https://rptu.de/international/master/prospective-students/master-programs/master-programs-in-english"
+  },
+  "dortds": {
+    "hash": "e3af540019f4d2606f4e72c99f7b368bda4cc60cdeda8f5a45e994ad33939694",
+    "final": "https://statistik.tu-dortmund.de/en/prospective-students/application-enrollment/master-data-science/"
+  },
+  "dread": {
+    "hash": "3b079c939989a374a6f2407382f57d74c8bd546fc1af42812db59586da88698f",
+    "final": "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en"
+  },
+  "dread2": {
+    "hash": "490836c7ab79bbb83882cd7f0ad87ae28229f8189784553f62e5215dd853072a",
+    "final": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_eignungsfeststellung_detail?autoid=73&set_language=en"
+  },
+  "kasad": {
+    "hash": "df82762b6801b1926b33d6492fa01f3e44321a9ad3201ba00d219214d4ada559",
+    "final": "https://www.uni-kassel.de/uni/en/study/artificial-intelligence-and-data-science-master/application-and-admission.html"
+  },
+  "manlang": {
+    "hash": "6e32cdd1805a76d32d135e68dfeccc5280259e812ae7092f4208fdf9563c64df",
+    "final": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/the-a-to-z-of-applying/masters-programs-foreign-language-requirements"
+  },
+  "munlang": {
+    "hash": "032dab1a278457127c33894b394ffba21f597e5f7e040629f113f5320d81f0b9",
+    "final": "https://www.wi.uni-muenster.de/prospective-students/our-courses-study/master-science-information-systems/application-and-admission"
+  }
+}

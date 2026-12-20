@@ -1,0 +1,1130 @@
+[
+  {
+    "university": "RPTU Kaiserslautern-Landau",
+    "state": "Rhineland-Palatinate",
+    "title": "Master Mathematics for Technology and Data Science",
+    "url": "https://math.rptu.de/en/studium/studiengaenge/msc/master-mathematics-for-technology-and-data-science"
+  },
+  {
+    "university": "TU Braunschweig",
+    "state": "Lower Saxony",
+    "title": "Data Science (Master)",
+    "url": "https://www.tu-braunschweig.de/en/degree-programmes/data-science-master"
+  },
+  {
+    "university": "Hochschule Bonn-Rhein-Sieg",
+    "state": "North Rhine-Westphalia",
+    "title": "Computer Science (MSc)",
+    "url": "https://www.h-brs.de/en/inf/study/master/computer-science"
+  },
+  {
+    "university": "TU Dortmund University",
+    "state": "North Rhine-Westphalia",
+    "title": "Master in Information Systems",
+    "url": "https://cs.tu-dortmund.de/en/studium/studiengaenge/master-wirtschaftsinformatik/"
+  },
+  {
+    "university": "University of Augsburg",
+    "state": "Bavaria",
+    "title": "Computer Science (M.Sc.)",
+    "url": "https://www.uni-augsburg.de/en/studium/studienangebot/uebersicht/computer-science-msc/"
+  },
+  {
+    "university": "University of Augsburg",
+    "state": "Bavaria",
+    "title": "Mathematics and Computer Science (M.Sc.)",
+    "url": "https://www.uni-augsburg.de/en/studium/studienangebot/uebersicht/mathematics-and-computer-science-msc/"
+  },
+  {
+    "university": "University of Freiburg",
+    "state": "Baden-Württemberg",
+    "title": "Informatik / Computer Science (M.Sc.)",
+    "url": "https://www.tf.uni-freiburg.de/bilder/studium_lehre/modulhandbuecher/module-handbook-m-sc-informatik-computer-science-po-2020-as-of-april-2025#page=119"
+  },
+  {
+    "university": "University of Stuttgart",
+    "state": "Baden-Württemberg",
+    "title": "Artificial Intelligence and Data Science M.Sc. for prospective students",
+    "url": "https://www.uni-stuttgart.de/en/study/study-programs/Artificial-Intelligence-and-Data-Science-M.Sc./?__locale=de"
+  },
+  {
+    "university": "University of Potsdam",
+    "state": "Brandenburg",
+    "title": "MSc Cognitive Systems: Language, Learning, and Reasoning",
+    "url": "https://www.ling.uni-potsdam.de/cogsys/"
+  },
+  {
+    "university": "University of Bremen",
+    "state": "Bremen",
+    "title": "Management Information Systems",
+    "url": "https://www.uni-bremen.de/en/wiwi/studies/masters-degree-programs-1/management-information-systems"
+  },
+  {
+    "university": "University of Bremen",
+    "state": "Bremen",
+    "title": "Computer Science (Master)",
+    "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/computer-science-master"
+  },
+  {
+    "university": "University of Mannheim",
+    "state": "Baden-Württemberg",
+    "title": "M.Sc. Business Informatics",
+    "url": "https://www.wim.uni-mannheim.de/en/academics/during-your-studies/msc-business-informatics/"
+  },
+  {
+    "university": "University of Münster",
+    "state": "North Rhine-Westphalia",
+    "title": "MSc Data Science",
+    "url": "https://www.uni-muenster.de/Datascience/"
+  },
+  {
+    "university": "University of Lübeck",
+    "state": "Schleswig-Holstein",
+    "title": "Master's program in Computer Science",
+    "url": "https://www2.uni-luebeck.de/en/study-program/computer-science-and-mathematics/information-technology/masters-program-in-computer-science/"
+  },
+  {
+    "university": "University of Lübeck",
+    "state": "Schleswig-Holstein",
+    "title": "Master's degree program in Medical Informatics",
+    "url": "https://www2.uni-luebeck.de/en/study-program/computer-science-and-mathematics/medical-informatics/masters-degree-program-in-medical-informatics/"
+  },
+  {
+    "university": "University of Siegen",
+    "state": "North Rhine-Westphalia",
+    "title": "ETI International Master's in Computer Science",
+    "url": "https://www.uni-siegen.de/en/nt/elektrotechnik-informatik/eti-international-masters-in-computer-science"
+  },
+  {
+    "university": "University of Siegen",
+    "state": "North Rhine-Westphalia",
+    "title": "Business and Health Analytics",
+    "url": "https://www.uni-siegen.de/en/study/master/business-and-health-analytics"
+  },
+  {
+    "university": "Trier University",
+    "state": "Rhineland-Palatinate",
+    "title": "Data Science, Master of Science (1-Subject)",
+    "url": "https://www.uni-trier.de/studium/studienangebot/studiengaenge-von-a-z/english-taught-masters-courses/data-science-master-of-science-1-subject-study-information-en"
+  },
+  {
+    "university": "Trier University",
+    "state": "Rhineland-Palatinate",
+    "title": "Natural Language Processing (Master)",
+    "url": "https://www.uni-trier.de/en/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/computerlinguistik-und-digital-humanities/studium/studienangebot/natural-language-processing-master"
+  },
+  {
+    "university": "University of Bamberg",
+    "state": "Bavaria",
+    "title": "M. Sc. Applied Computer Science",
+    "url": "https://www.uni-bamberg.de/en/ma-ai/"
+  },
+  {
+    "university": "University of Bayreuth",
+    "state": "Bavaria",
+    "title": "Master´s Program in Computer Science",
+    "url": "https://www.ai.uni-bayreuth.de/de/studium/master-computer-science/index.html"
+  },
+  {
+    "university": "University of Bayreuth",
+    "state": "Bavaria",
+    "title": "Scientific Computing (M.Sc.)",
+    "url": "https://www.uni-bayreuth.de/en/master/scientific-computing"
+  },
+  {
+    "university": "University of Bayreuth",
+    "state": "Bavaria",
+    "title": "Master's programme in Applied Computer Science",
+    "url": "https://www.ai.uni-bayreuth.de/en/study/master-angewandte_informatik/index.html"
+  },
+  {
+    "university": "University of Bayreuth",
+    "state": "Bavaria",
+    "title": "Human-Centered Data Science",
+    "url": "https://www.split.uni-bayreuth.de/en/Fields-of-study/Computational-Humanities/index.html"
+  },
+  {
+    "university": "Friedrich Schiller University Jena",
+    "state": "Thuringia",
+    "title": "Computational and Data Science",
+    "url": "https://www.uni-jena.de/en/6630/m-sc-computational-and-data-science"
+  },
+  {
+    "university": "Leipzig University",
+    "state": "Saxony",
+    "title": "Masterstudiengang Data Science",
+    "url": "https://se-pubs.dbs.uni-leipzig.de/index.php/study/mds"
+  },
+  {
+    "university": "Leipzig University",
+    "state": "Saxony",
+    "title": "Universität Leipzig: Master Earth System Data Science and Remote Sensing",
+    "url": "https://www.physes.uni-leipzig.de/en/studying/courses-of-study/master-earth-system-data-science-and-remote-sensing"
+  },
+  {
+    "university": "University of Marburg",
+    "state": "Hesse",
+    "title": "Data Science (Master of Science)",
+    "url": "https://www.uni-marburg.de/en/studying/after-your-first-degree/masters-programs/degree-programs/datasciencems"
+  },
+  {
+    "university": "Ulm University",
+    "state": "Baden-Württemberg",
+    "title": "Master of Science Artificial intelligence",
+    "url": "https://www.uni-ulm.de/en/study/application-and-enrolment/masters-programmes/master-of-science-artificial-intelligence/"
+  },
+  {
+    "university": "Ulm University",
+    "state": "Baden-Württemberg",
+    "title": "Master of Science in Mathematical Data Science",
+    "url": "https://www.uni-ulm.de/en/study/application-and-enrolment/masters-programmes/master-of-science-in-mathematical-data-science/"
+  },
+  {
+    "university": "RWTH Aachen University",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Data Science",
+    "url": "https://sc.informatik.rwth-aachen.de/de/studium/master/master-data-science/"
+  },
+  {
+    "university": "Technical University of Munich",
+    "state": "Bavaria",
+    "title": "Master Data Engineering and Analytics",
+    "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-data-engineering-and-analytics/"
+  },
+  {
+    "university": "Technical University of Munich",
+    "state": "Bavaria",
+    "title": "Master Mathematics in Data Science",
+    "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-mathematics-data-science/"
+  },
+  {
+    "university": "Technical University of Munich",
+    "state": "Bavaria",
+    "title": "Master AI in Biomedicine",
+    "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/ai-in-biomedicine/"
+  },
+  {
+    "university": "TU Berlin",
+    "state": "Berlin",
+    "title": "Digital Media and Technology M.Sc.",
+    "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/digital-media-and-technology-m-sc"
+  },
+  {
+    "university": "TU Berlin",
+    "state": "Berlin",
+    "title": "Media Technology M.Sc.",
+    "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/media-technology-m-sc"
+  },
+  {
+    "university": "TU Dresden",
+    "state": "Saxony",
+    "title": "Study Computational Modeling and Simulation (Master)",
+    "url": "https://tu-dresden.de/studium/vor-dem-studium/studienangebot/sins/sins_studiengang?autoid=29461&set_language=en"
+  },
+  {
+    "university": "TU Clausthal",
+    "state": "Lower Saxony",
+    "title": "Computer Science * (Master)",
+    "url": "https://www.studiengaenge.tu-clausthal.de/en/study-at-the-tu-clausthal/masters-programs/computer-science-master"
+  },
+  {
+    "university": "TU Ilmenau",
+    "state": "Thuringia",
+    "title": "Data Science (M.Sc.)",
+    "url": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/data-science-msc"
+  },
+  {
+    "university": "TU Ilmenau",
+    "state": "Thuringia",
+    "title": "Computer Science (M.Sc.)",
+    "url": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/computer-science-msc"
+  },
+  {
+    "university": "TU Ilmenau",
+    "state": "Thuringia",
+    "title": "Business Information Systems Engineering (M.Sc.)",
+    "url": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/business-information-systems-engineering-msc"
+  },
+  {
+    "university": "Anhalt University of Applied Sciences",
+    "state": "Saxony-Anhalt",
+    "title": "Data Science (M.Sc.)",
+    "url": "https://www.hs-anhalt.de/en/degree-programs/mds/study-outside-your-field-of-study.html"
+  },
+  {
+    "university": "Anhalt University of Applied Sciences",
+    "state": "Saxony-Anhalt",
+    "title": "Applied Computer Science & Software Localization",
+    "url": "https://www.hs-anhalt.de/en/university/department-5/overview.html"
+  },
+  {
+    "university": "Hamburg University of Applied Sciences",
+    "state": "Hamburg",
+    "title": "HAW-Hamburg: Computer Science (M.Sc.)",
+    "url": "https://www.haw-hamburg.de/en/master-computer-science/"
+  },
+  {
+    "university": "Rhine-Waal University of Applied Sciences",
+    "state": "North Rhine-Westphalia",
+    "title": "Information Engineering and Computer Science, MSc",
+    "url": "https://www.hochschule-rhein-waal.de/en/information-engineering-and-computer-science-msc"
+  },
+  {
+    "university": "Darmstadt University of Applied Sciences",
+    "state": "Hesse",
+    "title": "Data Science (M.Sc.)",
+    "url": "https://h-da.de/en/studies/study-programmes/study-programmes/natural-science-and-mathematics/data-science"
+  },
+  {
+    "university": "Deggendorf Institute of Technology",
+    "state": "Bavaria",
+    "title": "AI and Data Science, M.Sc.",
+    "url": "https://th-deg.de/aid-m-en"
+  },
+  {
+    "university": "Hof University of Applied Sciences",
+    "state": "Bavaria",
+    "title": "Information Systems in Public Administration (M.Sc.).",
+    "url": "https://studiengangsgenerator2.hof-university.de/en/degrees/33/40"
+  },
+  {
+    "university": "Frankfurt University of Applied Sciences",
+    "state": "Hesse",
+    "title": "General Computer Science (M.Sc.)",
+    "url": "https://www.frankfurt-university.de/en/start/general-computer-science-msc"
+  },
+  {
+    "university": "Frankfurt University of Applied Sciences",
+    "state": "Hesse",
+    "title": "Business Information Systems (M.Sc.)",
+    "url": "https://www.frankfurt-university.de/en/start/business-informatics-msc"
+  },
+  {
+    "university": "Frankfurt University of Applied Sciences",
+    "state": "Hesse",
+    "title": "Study for a Master of Science in Digital Business Management",
+    "url": "https://www.frankfurt-university.de/en/start/digital-business-management-msc"
+  },
+  {
+    "university": "Ravensburg-Weingarten University",
+    "state": "Baden-Württemberg",
+    "title": "Study program Computer Science (Master), Faculty of Electrical Engineering and Computer Science",
+    "url": "https://www.rwu.de/en/studies/study-programs/computer-science"
+  },
+  {
+    "university": "Kempten University of Applied Sciences",
+    "state": "Bavaria",
+    "title": "Master’s degree programme in Artificial Intelligence and Computer Vision",
+    "url": "https://www.hs-kempten.de/en/faculty-of-computer-science/degree-courses/masters-degrees/artificial-intelligence-and-computer-vision"
+  },
+  {
+    "university": "Bielefeld University",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Data Science (M.Sc.)",
+    "url": "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/studium-und-lehre/studiengaenge/master_data_science/"
+  },
+  {
+    "university": "Leibniz University Hannover",
+    "state": "Lower Saxony",
+    "title": "Computer Science (Master of Science)",
+    "url": "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/computer-science-1?limit=all"
+  },
+  {
+    "university": "Heidelberg University",
+    "state": "Baden-Württemberg",
+    "title": "Master Scientific Computing",
+    "url": "https://www.mathinf.uni-heidelberg.de/en/studies/programs/master-scientific-computing?overlay=menu"
+  },
+  {
+    "university": "University of Tübingen",
+    "state": "Baden-Württemberg",
+    "title": "M.Sc. Data Science in Business and Economics",
+    "url": "https://uni-tuebingen.de/fakultaeten/wirtschafts-und-sozialwissenschaftliche-fakultaet/faecher/fachbereich-wirtschaftswissenschaft/wirtschaftswissenschaft/studium/studiengaenge/master/msc-data-science-in-business-and-economics/?cHash=ff812abfb953ed715409ec17b0737904&darkschemeovr=1&safesearch=moderate&setlang=en-XL&ssp=1"
+  },
+  {
+    "university": "University of Regensburg",
+    "state": "Bavaria",
+    "title": "Human-Centred AI M.Sc.",
+    "url": "https://www.uni-regensburg.de/en/studies/prospective-students/study-programs/master/human-centred-ai-msc"
+  },
+  {
+    "university": "University of Regensburg",
+    "state": "Bavaria",
+    "title": "Computer Science M.Sc.",
+    "url": "https://www.uni-regensburg.de/en/studies/prospective-students/study-programs/master/computer-science-msc"
+  },
+  {
+    "university": "University of Cologne",
+    "state": "North Rhine-Westphalia",
+    "title": "Computational Sciences, Master of Science (M.Sc.)",
+    "url": "https://studieninteressierte.uni-koeln.de/range_of_courses/index_eng.html?app=true&id=380"
+  },
+  {
+    "university": "University of Cologne",
+    "state": "North Rhine-Westphalia",
+    "title": "Master of Science Computer Science",
+    "url": "https://cs.uni-koeln.de/en/institute-of-computer-science/studium-lehre-testseite/msc-informatik"
+  },
+  {
+    "university": "University of Cologne",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Information Systems",
+    "url": "https://wiso.uni-koeln.de/en/studies/master/master-information-systems/"
+  },
+  {
+    "university": "Brandenburg University of Technology",
+    "state": "Brandenburg",
+    "title": "Artificial Intelligence Engineering, Master of Science (M.Sc.)",
+    "url": "https://www.b-tu.de/en/kuenstliche-intelligenz-technologie-ms/"
+  },
+  {
+    "university": "Brandenburg University of Technology",
+    "state": "Brandenburg",
+    "title": "Mathematical Data Science, Master of Science (M.Sc.)",
+    "url": "https://www.b-tu.de/en/math-data-science-ms"
+  },
+  {
+    "university": "HTW Berlin",
+    "state": "Berlin",
+    "title": "Quantitative Finance and Data Science",
+    "url": "https://quantitative-finance-data-science.htw-berlin.de/en/"
+  },
+  {
+    "university": "TH Köln",
+    "state": "North Rhine-Westphalia",
+    "title": "Digital Sciences (Master’s program)",
+    "url": "https://www.th-koeln.de/en/academics/digital-sciences-masters-program--program-content_84160.php"
+  },
+  {
+    "university": "TH Köln",
+    "state": "North Rhine-Westphalia",
+    "title": "Automation & IT (Master's program)",
+    "url": "https://www.th-koeln.de/en/academics/automation--it-master_6815.php"
+  },
+  {
+    "university": "FH Aachen",
+    "state": "North Rhine-Westphalia",
+    "title": "About the Master Programme Information Systems",
+    "url": "https://www.fh-aachen.de/en/studies/degree-programmes/information-systems-msc/about-the-degree-program"
+  },
+  {
+    "university": "Hochschule Bielefeld",
+    "state": "North Rhine-Westphalia",
+    "title": "Research Master Data Science",
+    "url": "https://www.hsbi.de/en/academics/academic-programs/data-science"
+  },
+  {
+    "university": "Hamburg University of Technology",
+    "state": "Hamburg",
+    "title": "TUHH: Computer Science",
+    "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/masters-programs/computer-science"
+  },
+  {
+    "university": "Hamburg University of Technology",
+    "state": "Hamburg",
+    "title": "TUHH: Data Science",
+    "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/international-study-programs/data-science"
+  },
+  {
+    "university": "TU Bergakademie Freiberg",
+    "state": "Saxony",
+    "title": "Master Data Literacy und Business Analytics",
+    "url": "https://tu-freiberg.de/en/study/master-data-literacy-und-business-analytics"
+  },
+  {
+    "university": "TU Bergakademie Freiberg",
+    "state": "Saxony",
+    "title": "Master Mathematics for Data and Resource Sciences",
+    "url": "https://tu-freiberg.de/en/study/master-mathematics-data-and-resource-sciences"
+  },
+  {
+    "university": "TH Nürnberg",
+    "state": "Bavaria",
+    "title": "Digital Health Analytics (M.Sc.)",
+    "url": "https://www.th-nuernberg.de/en/faculties/soh/study/digital-health-analytics-m-sc/"
+  },
+  {
+    "university": "Albstadt-Sigmaringen University",
+    "state": "Baden-Württemberg",
+    "title": "Studium Data Engineering and Consulting (Master)",
+    "url": "https://www.hs-albsig.de/studienangebot/masterstudiengaenge/data-engineering-and-consulting/"
+  },
+  {
+    "university": "Aalen University",
+    "state": "Baden-Württemberg",
+    "title": "Machine Learning and Data Analytics",
+    "url": "https://www.hs-aalen.de/en/study-programmes/computer-science-artificial-intelligence/master/machine-learning-and-data-analytics/"
+  },
+  {
+    "university": "Esslingen University",
+    "state": "Baden-Württemberg",
+    "title": "Study Program Applied Computer Science (M. Sc.)",
+    "url": "https://www.hs-esslingen.de/en/computer-science-and-engineering/faculty/service/it/applied-computer-science"
+  },
+  {
+    "university": "Kaiserslautern University of Applied Sciences",
+    "state": "Rhineland-Palatinate",
+    "title": "Master Computer Science",
+    "url": "https://www.hs-kl.de/en/informatik-und-mikrosystemtechnik/studiengaenge/master-computer-science"
+  },
+  {
+    "university": "Johannes Gutenberg University Mainz",
+    "state": "Rhineland-Palatinate",
+    "title": "M. Sc. Computational Sciences",
+    "url": "https://www.fb08.uni-mainz.de/en/studies/courses-offered/msc-computational-sciences/"
+  },
+  {
+    "university": "Hochschule für Technik und Wirtschaft des Saarlandes",
+    "state": "Saarland",
+    "title": "Practical Computer Science M.Sc.",
+    "url": "https://www.htwsaar.de/en/studieren/studiengaenge/ingenieurwissenschaften/master/practical-computer-science-msc"
+  },
+  {
+    "university": "Furtwangen University",
+    "state": "Baden-Württemberg",
+    "title": "AIM: KI, Data Science and Digital Business Management",
+    "url": "https://www.hs-furtwangen.de/en/study/programmes/artificial-intelligence-and-data-science-for-digital-business-management-master"
+  },
+  {
+    "university": "University of Hildesheim",
+    "state": "Lower Saxony",
+    "title": "Wirtschaftsinformatik (M.Sc.)",
+    "url": "https://www.uni-hildesheim.de/studium/studieninteressierte/studiengaenge/masterstudium/wirtschaftsinformatik-master-of-science-msc-1/"
+  },
+  {
+    "university": "Saarland University",
+    "state": "Saarland",
+    "title": "Wirtschaftsinformatik (M.Sc.)",
+    "url": "https://www.uni-saarland.de/studium/angebot/master/wirtschaftsinformatik.html"
+  },
+  {
+    "university": "Ruhr University Bochum",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Fernstudiengang Applied IT Security",
+    "url": "https://informatik.rub.de/studium/its/maits/"
+  },
+  {
+    "university": "TU Braunschweig",
+    "state": "Lower Saxony",
+    "title": "Wirtschaftsinformatik (Master)",
+    "url": "https://www.tu-braunschweig.de/studienangebot/wirtschaftsinformatik-master"
+  },
+  {
+    "university": "TU Braunschweig",
+    "state": "Lower Saxony",
+    "title": "Computer Science (Master)",
+    "url": "https://www.tu-braunschweig.de/en/degree-programmes/computer-science-master/"
+  },
+  {
+    "university": "University of Göttingen",
+    "state": "Lower Saxony",
+    "title": "Wirtschaftsinformatik (M.Sc.)",
+    "url": "https://uni-goettingen.de/de/656180.html"
+  },
+  {
+    "university": "University of Göttingen",
+    "state": "Lower Saxony",
+    "title": "Angewandte Informatik (M.Sc.)",
+    "url": "https://www2.uni-goettingen.de/de/668042.html"
+  },
+  {
+    "university": "Freie Universität Berlin",
+    "state": "Berlin",
+    "title": "Informatik",
+    "url": "https://www.fu-berlin.de/studium/studienangebot/master/informatik/index.html"
+  },
+  {
+    "university": "Freie Universität Berlin",
+    "state": "Berlin",
+    "title": "Information Systems",
+    "url": "https://www.fu-berlin.de/en/studium/studienangebot/master/wirtschaftsinformatik/index.html"
+  },
+  {
+    "university": "TU Dortmund University",
+    "state": "North Rhine-Westphalia",
+    "title": "Informatik (M.Sc.) Master an der TU Dortmund",
+    "url": "https://www.tu-dortmund.de/studiengangsdetail/informatik-757/"
+  },
+  {
+    "university": "University of Augsburg",
+    "state": "Bavaria",
+    "title": "Business & Information Systems Engineering (M.Sc.)",
+    "url": "https://www.uni-augsburg.de/en/fakultaet/fai/informatik/studienangebot/msc-win/"
+  },
+  {
+    "university": "TU Darmstadt",
+    "state": "Hesse",
+    "title": "Wirtschaftsinformatik",
+    "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_181632.en.jsp"
+  },
+  {
+    "university": "Bauhaus-Universität Weimar",
+    "state": "Thuringia",
+    "title": "Human-Computer Interaction (M.Sc.)",
+    "url": "https://www.uni-weimar.de/de/studium/studiengaenge/human-computer-interaction-msc/"
+  },
+  {
+    "university": "University of Stuttgart",
+    "state": "Baden-Württemberg",
+    "title": "Master Informatik",
+    "url": "https://www.f05.uni-stuttgart.de/informatik/studierende/master/informatik/"
+  },
+  {
+    "university": "University of Stuttgart",
+    "state": "Baden-Württemberg",
+    "title": "M.Sc. Software Engineering",
+    "url": "https://www.f05.uni-stuttgart.de/informatik/interessierte/msc-softwareengineering/"
+  },
+  {
+    "university": "University of Stuttgart",
+    "state": "Baden-Württemberg",
+    "title": "Wirtschaftsinformatik M.Sc. für Interessierte",
+    "url": "https://www.bwi.uni-stuttgart.de/lehre/fachstudienberatung/Testimonials/Wirtschaftsinformatik-M.Sc./"
+  },
+  {
+    "university": "University of Potsdam",
+    "state": "Brandenburg",
+    "title": "Computer Science",
+    "url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/computer-science"
+  },
+  {
+    "university": "University of Potsdam",
+    "state": "Brandenburg",
+    "title": "Wirtschaftsinformatik und Digitale Transformation",
+    "url": "https://www.uni-potsdam.de/de/studium/studienangebot/master/wirtschaftsinformatik-und-digitale-transformation"
+  },
+  {
+    "university": "University of Potsdam",
+    "state": "Brandenburg",
+    "title": "IT-Systems Engineering",
+    "url": "https://www.uni-potsdam.de/de/studium/beratung/studienfachberatung/it-systems-engineering"
+  },
+  {
+    "university": "University of Hamburg",
+    "state": "Hamburg",
+    "title": "Informatik",
+    "url": "https://www.uni-hamburg.de/en/campuscenter/studienangebot/studiengang.html?programID=1169736026"
+  },
+  {
+    "university": "University of Hamburg",
+    "state": "Hamburg",
+    "title": "MSc Information Systems",
+    "url": "https://www.inf.uni-hamburg.de/en/studies/master/wiinf.html"
+  },
+  {
+    "university": "University of Würzburg",
+    "state": "Bavaria",
+    "title": "Master Informatik",
+    "url": "https://www.informatik.uni-wuerzburg.de/studium/studiengaenge/master-informatik/"
+  },
+  {
+    "university": "University of Münster",
+    "state": "North Rhine-Westphalia",
+    "title": "MSc Informatik  FB 10",
+    "url": "https://www.uni-muenster.de/FB10/Studium/studiengaenge/msc_informatik.shtml"
+  },
+  {
+    "university": "University of Lübeck",
+    "state": "Schleswig-Holstein",
+    "title": "Master's degree program IT Security",
+    "url": "https://www2.uni-luebeck.de/en/studium/informatik-und-mathematik/it-security/masters-degree-program-it-security/"
+  },
+  {
+    "university": "University of Siegen",
+    "state": "North Rhine-Westphalia",
+    "title": "Business Information Systems",
+    "url": "https://www.uni-siegen.de/en/study/master/business-information-systems"
+  },
+  {
+    "university": "University of Koblenz",
+    "state": "Rhineland-Palatinate",
+    "title": "Informatik",
+    "url": "https://www.uni-koblenz.de/de/studium/studienangebot/informatik-msc?degree=msc"
+  },
+  {
+    "university": "University of Koblenz",
+    "state": "Rhineland-Palatinate",
+    "title": "Wirtschaftsinformatik",
+    "url": "https://www.uni-koblenz.de/de/studium/studienangebot/wirtschaftsinformatik-msc"
+  },
+  {
+    "university": "Trier University",
+    "state": "Rhineland-Palatinate",
+    "title": "Wirtschaftsinformatik",
+    "url": "https://www.uni-trier.de/studium/studienangebot/studienfaecher/wirtschaftsinformatik"
+  },
+  {
+    "university": "Trier University",
+    "state": "Rhineland-Palatinate",
+    "title": "Informatik",
+    "url": "https://www.uni-trier.de/en/studium/studienangebot/studienfaecher/informatik"
+  },
+  {
+    "university": "University of Bamberg",
+    "state": "Bavaria",
+    "title": "Master programme Information Systems at a glance",
+    "url": "https://www.uni-bamberg.de/en/ma-wi/at-a-glance/"
+  },
+  {
+    "university": "University of Duisburg-Essen",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Informatik",
+    "url": "https://www.uni-due.de/bmai/msc-ueberblick.php"
+  },
+  {
+    "university": "University of Duisburg-Essen",
+    "state": "North Rhine-Westphalia",
+    "title": "M. Sc. Software Engineering",
+    "url": "https://www.uni-due.de/bmse/msc-ueberblick.php"
+  },
+  {
+    "university": "University of Duisburg-Essen",
+    "state": "North Rhine-Westphalia",
+    "title": "M.Sc. Computer Engineering",
+    "url": "https://www.uni-due.de/iw/de/studium/m-ce.php"
+  },
+  {
+    "university": "University of Kassel",
+    "state": "Hesse",
+    "title": "Master's Program in Computer Science in Kassel",
+    "url": "https://www.uni-kassel.de/uni/en/study/computer-science-masters.html"
+  },
+  {
+    "university": "Friedrich Schiller University Jena",
+    "state": "Thuringia",
+    "title": "Informatik",
+    "url": "https://www.uni-jena.de/6680/m-sc-informatik"
+  },
+  {
+    "university": "Friedrich Schiller University Jena",
+    "state": "Thuringia",
+    "title": "M.Sc. Wirtschaftsinformatik",
+    "url": "https://www.wiwi.uni-jena.de/2680/m-sc-wiinfo"
+  },
+  {
+    "university": "Leipzig University",
+    "state": "Saxony",
+    "title": "Universität Leipzig: Informatik M. Sc.",
+    "url": "https://www.uni-leipzig.de/studium/vor-dem-studium/studienangebot/studiengang/course/show/informatik-m-sc"
+  },
+  {
+    "university": "University of Marburg",
+    "state": "Hesse",
+    "title": "Computer Science (M.Sc.)",
+    "url": "https://www.uni-marburg.de/de/studium/nach-dem-abschluss/masterstudium/masterstudiengaenge/m-computer-science"
+  },
+  {
+    "university": "University of Marburg",
+    "state": "Hesse",
+    "title": "M.Sc. Wirtschaftsinformatik",
+    "url": "https://www.mathematik.uni-marburg.de/modulhandbuch/20182/MSc_Wirtschaftsinformatik/nach_niveau.html"
+  },
+  {
+    "university": "Ulm University",
+    "state": "Baden-Württemberg",
+    "title": "Software Engineering",
+    "url": "https://www.uni-ulm.de/en/study/study-at-ulm-university/study-programmes/course-information/course/software-engineering-master/"
+  },
+  {
+    "university": "Ulm University",
+    "state": "Baden-Württemberg",
+    "title": "Computer Science",
+    "url": "https://www.uni-ulm.de/en/study/study-at-ulm-university/study-programmes/course-information/course/informatik-master/"
+  },
+  {
+    "university": "RWTH Aachen University",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Software Systems Engineering",
+    "url": "https://sc.informatik.rwth-aachen.de/de/studium/master/sse/"
+  },
+  {
+    "university": "RWTH Aachen University",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Informatik",
+    "url": "https://sc.informatik.rwth-aachen.de/en/studium/master/informatik/"
+  },
+  {
+    "university": "TU Berlin",
+    "state": "Berlin",
+    "title": "Computer Science (Informatik) M.Sc.",
+    "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/computer-science-informatik-m-sc"
+  },
+  {
+    "university": "TU Berlin",
+    "state": "Berlin",
+    "title": "M.Sc. Information Systems Management (Wirtschaftsinformatik)",
+    "url": "https://www.tu.berlin/en/eecs/academics-teaching/organizing-your-studies/during-your-studies/msc-information-systems-management-wirtschaftsinformatik"
+  },
+  {
+    "university": "TU Chemnitz",
+    "state": "Saxony",
+    "title": "Degree Program Computer Science (M.Sc.)",
+    "url": "https://www.tu-chemnitz.de/informatik/studium/studiengaenge/ma_informatik.php.en"
+  },
+  {
+    "university": "TU Chemnitz",
+    "state": "Saxony",
+    "title": "Degree Program Applied Computer Science (M.Sc.)",
+    "url": "https://www.tu-chemnitz.de/informatik/studium/studiengaenge/ma_angewandte_informatik.php.en"
+  },
+  {
+    "university": "TU Clausthal",
+    "state": "Lower Saxony",
+    "title": "Wirtschaftsinformatik (Master)",
+    "url": "https://www.imel.tu-clausthal.de/studium/studiengaenge/wirtschaftsinformatik-master"
+  },
+  {
+    "university": "TU Ilmenau",
+    "state": "Thuringia",
+    "title": "Computer Engineering (M.Sc.)",
+    "url": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/computer-and-systems-engineering-msc"
+  },
+  {
+    "university": "Heinrich Heine University Düsseldorf",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Informatik",
+    "url": "https://www.cs.hhu.de/en/master-informatik"
+  },
+  {
+    "university": "TH Rosenheim",
+    "state": "Bavaria",
+    "title": "Master Informatik",
+    "url": "https://www.th-rosenheim.de/studium-und-weiterbildung/studienangebot-der-th-rosenheim/masterstudiengaenge/informatik"
+  },
+  {
+    "university": "Deggendorf Institute of Technology",
+    "state": "Bavaria",
+    "title": "Wirtschaftsinformatik, M.Sc.",
+    "url": "https://th-deg.de/wi-m"
+  },
+  {
+    "university": "Deggendorf Institute of Technology",
+    "state": "Bavaria",
+    "title": "Applied Computer Sciences Master",
+    "url": "https://www.th-deg.de/ai-m-en"
+  },
+  {
+    "university": "Schmalkalden University of Applied Sciences",
+    "state": "Thuringia",
+    "title": "Master of Science Wirtschaftsinformatik & Digitale Transformation",
+    "url": "https://www.hs-schmalkalden.de/en/studying/programmes/master-degree-courses/wirtschaftsinformatik-digitale-transformation-msc"
+  },
+  {
+    "university": "Hof University of Applied Sciences",
+    "state": "Bavaria",
+    "title": "Informatik M.Sc.",
+    "url": "https://www.hof-university.de/studium/studiengaenge-und-weiterbildungs-programme/studiengaenge/informatik-msc.html"
+  },
+  {
+    "university": "Frankfurt University of Applied Sciences",
+    "state": "Hesse",
+    "title": "High Integrity Systems (M.Sc.)",
+    "url": "https://www.frankfurt-university.de/high-integrity-systems-msc"
+  },
+  {
+    "university": "Mittweida University of Applied Sciences",
+    "state": "Saxony",
+    "title": "Cybercrime/Cybersecurity (Master’s degree)",
+    "url": "https://www.hs-mittweida.de/en/studying/course-offerings/cybercrime/cybersecurity-masters/"
+  },
+  {
+    "university": "Mittweida University of Applied Sciences",
+    "state": "Saxony",
+    "title": "Networked Intelligent Systems (Master’s degree programme)",
+    "url": "https://www.hs-mittweida.de/en/study/course-offerings/electrical-engineering-automation-masters/networked-intelligent-systems/"
+  },
+  {
+    "university": "Offenburg University of Applied Sciences",
+    "state": "Baden-Württemberg",
+    "title": "Enterprise and IT Security",
+    "url": "https://www.hs-offenburg.de/en/studies/masters-programs/enterprise-and-it-security"
+  },
+  {
+    "university": "Kempten University of Applied Sciences",
+    "state": "Bavaria",
+    "title": "Computer Science (master’s) degree programme",
+    "url": "https://www.hs-kempten.de/en/faculty-of-computer-science/degree-courses/masters-degrees/computer-science"
+  },
+  {
+    "university": "University of Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "title": "Wirtschaftsinformatik M.Sc.",
+    "url": "https://www.informatik.uni-rostock.de/studium-lehre/master-studiengaenge/wirtschaftsinformatik-msc/"
+  },
+  {
+    "university": "Kiel University",
+    "state": "Schleswig-Holstein",
+    "title": "Master Wirtschaftsinformatik studieren",
+    "url": "https://www.uni-kiel.de/de/tf/studieren/ma-wirtschaftsinformatik"
+  },
+  {
+    "university": "Bielefeld University",
+    "state": "North Rhine-Westphalia",
+    "title": "Intelligente Interaktive Systeme",
+    "url": "https://www.uni-bielefeld.de/fakultaeten/technische-fakultaet/studium/master/iisy/"
+  },
+  {
+    "university": "Leibniz University Hannover",
+    "state": "Lower Saxony",
+    "title": "Technische Informatik (Master of Science)",
+    "url": "https://www.uni-hannover.de/studium/studienangebot/info/studiengang/detail/technische-informatik-1"
+  },
+  {
+    "university": "Heidelberg University",
+    "state": "Baden-Württemberg",
+    "title": "Data and Computer Science",
+    "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master"
+  },
+  {
+    "university": "University of Tübingen",
+    "state": "Baden-Württemberg",
+    "title": "Informatik Master",
+    "url": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/studium/studierende/lehre-studienorganisation/studiengaenge/informatik/master/"
+  },
+  {
+    "university": "University of Regensburg",
+    "state": "Bavaria",
+    "title": "Management information systems M.Sc.",
+    "url": "https://www.uni-regensburg.de/en/studies/prospective-students/study-programs/master/management-information-systems-msc"
+  },
+  {
+    "university": "LMU Munich",
+    "state": "Bavaria",
+    "title": "Informatik (Master/Hauptfach) 4501",
+    "url": "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/informatik-master-hauptfach-4501.html"
+  },
+  {
+    "university": "LMU Munich",
+    "state": "Bavaria",
+    "title": "Software Engineering (Master/Hauptfach) 4558",
+    "url": "https://www.lmu.de/de/studium/studienangebot/alle-studienfaecher-und-studiengaenge/software-engineering-master-hauptfach-4558.html"
+  },
+  {
+    "university": "Goethe University Frankfurt",
+    "state": "Hesse",
+    "title": "Computer Science Master",
+    "url": "https://www.uni-frankfurt.de/en/studium/studiengaenge/informatik-master"
+  },
+  {
+    "university": "University of Wuppertal",
+    "state": "North Rhine-Westphalia",
+    "title": "Informatik (M.Sc.)",
+    "url": "https://zsb.uni-wuppertal.de/de/studienangebot-1/studienangebot/master/informatik-msc/"
+  },
+  {
+    "university": "Brandenburg University of Technology",
+    "state": "Brandenburg",
+    "title": "Informatik, Master of Science (M.Sc.)",
+    "url": "https://www.b-tu.de/informatik-ms/page"
+  },
+  {
+    "university": "HTW Berlin",
+    "state": "Berlin",
+    "title": "Master Informatik in Berlin",
+    "url": "https://www.htw-berlin.de/studium/studiengaenge/master-informatik-in-berlin"
+  },
+  {
+    "university": "Berliner Hochschule für Technik",
+    "state": "Berlin",
+    "title": "Information and Communications Engineering (M.Eng.): BHT Berlin",
+    "url": "https://www.bht-berlin.de/m-ic/"
+  },
+  {
+    "university": "Berliner Hochschule für Technik",
+    "state": "Berlin",
+    "title": "Medieninformatik (M.Sc.): BHT Berlin",
+    "url": "https://www.bht-berlin.de/m-mi?ADMCMD_editIcons=1"
+  },
+  {
+    "university": "TH Köln",
+    "state": "North Rhine-Westphalia",
+    "title": "Informatik / Computer Science (Master)",
+    "url": "https://www.th-koeln.de/studium/informatik--computer-science-master_4152.php"
+  },
+  {
+    "university": "TH Köln",
+    "state": "North Rhine-Westphalia",
+    "title": "Computer Science and Systems Engineering (Master's program)",
+    "url": "https://www.th-koeln.de/en/academics/computer-science--engineering-masters-program_106742.php"
+  },
+  {
+    "university": "FH Aachen",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Informatik in Voll- und Teilzeit",
+    "url": "https://www.fh-aachen.de/studium/studiengaenge/informatik-msc"
+  },
+  {
+    "university": "Hochschule Ruhr West",
+    "state": "North Rhine-Westphalia",
+    "title": "Master Informatik",
+    "url": "https://informatik.hs-ruhrwest.de/master-informatik/"
+  },
+  {
+    "university": "Dortmund University of Applied Sciences and Arts",
+    "state": "North Rhine-Westphalia",
+    "title": "Wirtschaftsinformatik (Master), Verbundstudium",
+    "url": "https://www1.fh-dortmund.de/studiengaenge/wirtschaftsinformatik-verbundstudium-master.php?loc=de"
+  },
+  {
+    "university": "Osnabrück University of Applied Sciences",
+    "state": "Lower Saxony",
+    "title": "Wirtschaftsinformatik (M.Sc.), berufsbegleitend",
+    "url": "https://www.hs-osnabrueck.de/studium/studienangebot/master/wirtschaftsinformatik-msc-berufsbegleitend"
+  },
+  {
+    "university": "Osnabrück University of Applied Sciences",
+    "state": "Lower Saxony",
+    "title": "Informatik (M.Sc.)",
+    "url": "https://www.hs-osnabrueck.de/studium/studienangebot/master/informatik-msc/"
+  },
+  {
+    "university": "Hochschule Bremen",
+    "state": "Bremen",
+    "title": "Study Computer Science M.Sc. (optional dual study mode)",
+    "url": "https://www.hs-bremen.de/en/study/degree-programme/computer-science-msc/"
+  },
+  {
+    "university": "Hamburg University of Technology",
+    "state": "Hamburg",
+    "title": "TUHH: Computer Science in Engineering",
+    "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/masters-programs/computer-science-in-engineering"
+  },
+  {
+    "university": "Technische Hochschule Lübeck",
+    "state": "Schleswig-Holstein",
+    "title": "Informatik M.Sc.",
+    "url": "https://www.th-luebeck.de/studium/studienangebot/studiengaenge/informatik-msc/uebersicht/"
+  },
+  {
+    "university": "Hochschule Wismar",
+    "state": "Mecklenburg-Vorpommern",
+    "title": "Wirtschaftsinformatik, Master",
+    "url": "https://www.fww.hs-wismar.de/studium/master/wirtschaftsinformatik/"
+  },
+  {
+    "university": "TH Wildau",
+    "state": "Brandenburg",
+    "title": "Business Computing (M.Sc.)",
+    "url": "https://en.th-wildau.de/study/programmes/business-computing-msc"
+  },
+  {
+    "university": "TH Brandenburg",
+    "state": "Brandenburg",
+    "title": "Wirtschaftsinformatik",
+    "url": "https://wirtschaft.th-brandenburg.de/studium/masterstudiengaenge/wirtschaftsinformatik/"
+  },
+  {
+    "university": "TH Brandenburg",
+    "state": "Brandenburg",
+    "title": "Informatik",
+    "url": "https://informatik.th-brandenburg.de/studium/masterstudiengaenge/informatik/"
+  },
+  {
+    "university": "Martin Luther University Halle-Wittenberg",
+    "state": "Saxony-Anhalt",
+    "title": "M.Sc. Wirtschaftsinformatik",
+    "url": "https://www.wiwi.uni-halle.de/studienangebot/master_wi/"
+  },
+  {
+    "university": "TU Bergakademie Freiberg",
+    "state": "Saxony",
+    "title": "Master Angewandte Informatik",
+    "url": "https://tu-freiberg.de/en/study/master-angewandte-informatik"
+  },
+  {
+    "university": "HTW Dresden",
+    "state": "Saxony",
+    "title": "Master Angewandte Informatik: HTW Dresden",
+    "url": "https://www.htw-dresden.de/studium/vor-dem-studium/studienangebot/master-angewandte-informatik"
+  },
+  {
+    "university": "HTWK Leipzig",
+    "state": "Saxony",
+    "title": "Informatik",
+    "url": "https://fim.htwk-leipzig.de/studium/masterstudiengaenge/informatik"
+  },
+  {
+    "university": "TH Nürnberg",
+    "state": "Bavaria",
+    "title": "Computer Science (M.Sc.)",
+    "url": "https://www.th-nuernberg.de/en/faculties/in/study/computer-science-msc/"
+  },
+  {
+    "university": "Albstadt-Sigmaringen University",
+    "state": "Baden-Württemberg",
+    "title": "Studium Advanced IT Security (Master)",
+    "url": "https://www.hs-albsig.de/studienangebot/masterstudiengaenge/advanced-it-security"
+  },
+  {
+    "university": "Albstadt-Sigmaringen University",
+    "state": "Baden-Württemberg",
+    "title": "Studium Systems Engineering (Master)",
+    "url": "https://www.hs-albsig.de/studienangebot/masterstudiengaenge/systems-engineering"
+  },
+  {
+    "university": "Aalen University",
+    "state": "Baden-Württemberg",
+    "title": "Informatik Master: Studienverlauf und Zulassung im Detail",
+    "url": "https://www.hs-aalen.de/studienangebot/informatik-kuenstliche-intelligenz/master/informatik/curriculum/"
+  },
+  {
+    "university": "Aalen University",
+    "state": "Baden-Württemberg",
+    "title": "Wirtschaftsinformatik Master: Curriculum und Vertiefungen",
+    "url": "https://www.hs-aalen.de/studienangebot/informatik-kuenstliche-intelligenz/master/wirtschaftsinformatik/curriculum/"
+  },
+  {
+    "university": "Mannheim University of Applied Sciences",
+    "state": "Baden-Württemberg",
+    "title": "Software Engineering M. Sc.",
+    "url": "https://www.informatik.hs-mannheim.de/en/masterstudiengaenge/software-engineering-m-sc.html"
+  },
+  {
+    "university": "HFT Stuttgart",
+    "state": "Baden-Württemberg",
+    "title": "Master Software Technology",
+    "url": "https://www.hft-stuttgart.de/informatik/master-software-technology"
+  },
+  {
+    "university": "HFT Stuttgart",
+    "state": "Baden-Württemberg",
+    "title": "Master-Studium Digitale Prozesse und Technologien",
+    "url": "https://www.hft-stuttgart.de/informatik/master-digitale-prozesse-und-technologien?cHash=cb5b2a72840fd73d6a008ea5f7448961&mdrv=www.hft-stuttgart.de"
+  },
+  {
+    "university": "Johannes Gutenberg University Mainz",
+    "state": "Rhineland-Palatinate",
+    "title": "Wirtschaftswissenschaftliche Informatik M.Sc.",
+    "url": "https://www.studium.uni-mainz.de/studienwahl/studienangebot/wirtschaftswissenschaftliche-informatik-msc/"
+  },
+  {
+    "university": "Johannes Gutenberg University Mainz",
+    "state": "Rhineland-Palatinate",
+    "title": "M. Sc. Mathematik-Informatik",
+    "url": "https://www.fb08.uni-mainz.de/studium/studienangebot/msc-mathematik-informatik/"
+  },
+  {
+    "university": "Hochschule für Technik und Wirtschaft des Saarlandes",
+    "state": "Saarland",
+    "title": "Technische Informatik M.Sc.",
+    "url": "https://www.htwsaar.de/studieren/studiengaenge/ingenieurwissenschaften/master/technische-informatik-msc"
+  },
+  {
+    "university": "Worms University of Applied Sciences",
+    "state": "Rhineland-Palatinate",
+    "title": "Wirtschaftsinformatik Master studieren",
+    "url": "https://www.hs-worms.de/master-wirtschaftsinformatik/"
+  },
+  {
+    "university": "Worms University of Applied Sciences",
+    "state": "Rhineland-Palatinate",
+    "title": "Angewandte Informatik Master studieren",
+    "url": "https://www.hs-worms.de/master-angewandte-informatik/"
+  },
+  {
+    "university": "Furtwangen University",
+    "state": "Baden-Württemberg",
+    "title": "Computer Science Master, master complex IT challenges",
+    "url": "https://www.hs-furtwangen.de/en/study/programmes/computer-science-master"
+  }
+]

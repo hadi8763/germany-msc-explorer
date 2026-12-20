@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.env*
+private*
+snapshot.json
+report.json
+*.ics
+*.csv
+__pycache__/
