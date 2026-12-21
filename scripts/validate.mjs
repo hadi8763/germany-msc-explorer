@@ -1,9 +1,8 @@
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 const read = (file) => JSON.parse(readFileSync("data/" + file + ".json"));
-const progs = read("programmes"),
-  src = read("sources"),
-  leads = read("research");
+import { programmes as progs, sources as src } from "../src/catalogue.mjs";
+const leads = read("research");
 function unique(list) {
   assert.equal(new Set(list).size, list.length, "Duplicate entry");
 }
@@ -47,6 +46,7 @@ for (const p of progs) {
     );
     if (
       [
+        "daad",
         "portal",
         "website",
         "account",

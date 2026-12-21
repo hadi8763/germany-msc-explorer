@@ -1,6 +1,5 @@
 import { berlin, phase, val, days } from "../src/core.mjs";
-import programmes from "../data/programmes.json" with { type: "json" };
-import sources from "../data/sources.json" with { type: "json" };
+import { programmes, sources } from "../src/catalogue.mjs";
 console.log("# Admissions audit · " + berlin() + " Berlin");
 for (const p of programmes) {
   const missing = [

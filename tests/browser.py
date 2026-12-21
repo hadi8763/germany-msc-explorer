@@ -1,6 +1,6 @@
 """Optional Playwright smoke suite. Build first, then python tests/browser.py."""
 from playwright.sync_api import sync_playwright
-import os,sys,tempfile,json
+import os,json,csv,io
 from pathlib import Path
 with sync_playwright() as x:
  b=x.chromium.launch(executable_path=os.getenv('CHROMIUM') or None)
@@ -87,6 +87,39 @@ with sync_playwright() as x:
   assert p.get_by_label('CGPA').input_value()=='3'
   nav('Research queue')
   assert p.locator('main a').count()>1
+  nav('Universities')
+  assert '256 institutions' in p.locator('.index-count').inner_text()
+  p.get_by_label('Directory coverage').select_option('daad')
+  assert '231 institutions' in p.locator('.index-count').inner_text()
+  assert p.locator('.directory > details').count() == 231
+  with p.expect_download() as down:click('Export CSV')
+  data=list(csv.reader(io.StringIO(down.value.path().read_text(encoding='utf-8-sig'))))
+  assert all(len(r)==12 for r in data)
+  assert len(set(r[0] for r in data[1:]))==231
+  assert any(r[2]=='No programme recorded' for r in data)
+  p.get_by_label('Search universities').fill('Siegen')
+  assert p.locator('.directory > details').count()==1
+  p.locator('.directory > details > summary').first.click()
+  assert p.evaluate('document.documentElement.scrollWidth')<=w
+  p.locator('.directory .event').filter(has_text='Computer Science').first.click()
+  info=p.locator('dialog').inner_text()
+  assert '30 Apr 2027' in info and 'Not accepted' in info
+  assert '/4591/' in p.locator('dialog a').filter(has_text='DAAD listing').first.get_attribute('href')
+  click('Close')
+  nav('Explorer')
+  click('CS background listed')
+  click('English track')
+  assert '125 programmes' in p.locator('.resultbar').inner_text()
+  p.get_by_label('Search programmes').fill('daad-9704')
+  assert 'Check DAAD dates' in p.locator('main').inner_text()
+  click('Winter confirmed')
+  assert 'No results' in p.locator('main').inner_text()
+  click('Clear all')
+  p.get_by_text('Confirmed winter options for CS graduates',exact=True).first.click()
+  assert '14 programmes' in p.locator('.resultbar').inner_text()
+  p.reload()
+  assert '14 programmes' in p.locator('.resultbar').inner_text()
+  assert p.evaluate('document.documentElement.scrollWidth')<=w
   nav('Verification')
   assert 'Research coverage' in p.locator('main').inner_text()
   click('Theme')

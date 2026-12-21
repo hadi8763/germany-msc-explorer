@@ -1,5 +1,4 @@
-import data from "../data/programmes.json";
-import sources from "../data/sources.json";
+import { programmes as data, sources } from "./catalogue.mjs";
 import monitor from "../data/monitor.json";
 import { phase, active, val, days, grade } from "./core.mjs";
 export interface Fact {
@@ -55,6 +54,12 @@ export const labels: Record<string, string> = {
   state: "State",
   kind: "Public / private",
   degree: "Degree",
+  daad: "DAAD entry",
+  csEntry: "CS background",
+  season: "DAAD intake pattern",
+  duration: "Programme length",
+  listedWindow: "DAAD dates to check",
+  listedIELTS: "DAAD IELTS Academic",
   language: "Teaching language",
   targetIntake: "Target intake",
   intake: "Intake status",
@@ -142,6 +147,7 @@ export const labels: Record<string, string> = {
 };
 export const links = [
   "account",
+  "daad",
   "website",
   "portal",
   "instructions",
@@ -154,20 +160,20 @@ export const links = [
 ];
 export const sections: Record<string, string[]> = {
   [`${targetIntake} · Application dates`]:
-    "intake scope start end opensAt closeTime otherApplicants usual rolling decision commence testDate examPeriod vpdDate enrol fundDate".split(
+    "intake season duration scope start end opensAt closeTime otherApplicants listedWindow usual rolling decision commence testDate examPeriod vpdDate enrol fundDate".split(
       " ",
     ),
   Language:
-    "language moi malaysia proof cefr ielts bands online oneSkill toefl pte alternative validity german".split(
+    "language moi malaysia proof cefr ielts listedIELTS bands online oneSkill toefl pte alternative validity german".split(
       " ",
     ),
   "Academic requirements":
-    "subject grade years ects bridge math stats separateStats combined cs business theory programming security thesis rank exam interview gre work ranking".split(
+    "csEntry subject grade years ects bridge math stats separateStats combined cs business theory programming security thesis rank exam interview gre work ranking".split(
       " ",
     ),
   Costs: "fee direct processing tuition semester scholarship".split(" "),
   "How to apply":
-    "method ua vpd steps docs website portal account instructions recognition form regulations handbook faq contact".split(
+    "method ua vpd steps docs website daad portal account instructions recognition form regulations handbook faq contact".split(
       " ",
     ),
 };
@@ -188,6 +194,10 @@ export function displayFact(f: Fact) {
 }
 export const checks = [
   "Winter confirmed",
+  "DAAD listings",
+  "CS background listed",
+  "MSc",
+  "DAAD dates to check",
   "Open now",
   "Upcoming",
   "MOI accepted",
@@ -218,6 +228,7 @@ export const checks = [
 export function filter(p: Program, k: string, g: Profile, clock: string) {
   const v = (key: string) => val(p, key),
     s = phase(p, clock);
+  if (k === "DAAD listings") return !!v("daad");
   if (k === "Review required") return s === k;
   if (k === "Potential matches")
     return (
@@ -229,6 +240,12 @@ export function filter(p: Program, k: string, g: Profile, clock: string) {
     );
   if (p.review || v("warning")) return false;
   switch (k) {
+    case "CS background listed":
+      return !!v("csEntry");
+    case "MSc":
+      return !!v("degree")?.includes("MSc");
+    case "DAAD dates to check":
+      return !!v("listedWindow");
     case "Winter confirmed":
       return v("intake") === "Confirmed";
     case "Upcoming":
@@ -239,7 +256,10 @@ export function filter(p: Program, k: string, g: Profile, clock: string) {
     case "No IELTS via MOI":
       return v("moi") === "Accepted";
     case "English track":
-      return !!v("language")?.includes("English");
+      return (
+        !!v("language")?.includes("English") &&
+        v("language") !== "English & German"
+      );
     case "Free application":
       return v("free") === "Yes";
     case "Free direct":

@@ -83,6 +83,7 @@ import research from "../data/research.json";
 import statusFile from "../data/monitor.json";
 import Skyline from "./Art";
 import MapPane from "./Map";
+import Directory, { normalize, searchText } from "./Directory";
 import "./style.css";
 const nav = [
   ["Explorer", Compass],
@@ -91,6 +92,7 @@ const nav = [
   ["Deadlines", CalendarDays],
   ["Applications", ClipboardList],
   ["My profile", UserRound],
+  ["Universities", Landmark],
   ["University map", MapPinned],
   ["Research queue", Library],
   ["Verification", ShieldCheck],
@@ -275,6 +277,12 @@ function Emblem({ p }: { p: Program }) {
   );
 }
 
+function preset(): string[] {
+  const cs = ["CS background listed", "English track"];
+  if (location.hash === "#WinterCS") return [...cs, "Winter confirmed"];
+  if (location.hash === "#EnglishCS") return cs;
+  return [];
+}
 function where(): Page {
   return (
     nav.find(([n]) => encodeURIComponent(n) === location.hash.slice(1))?.[0] ||
@@ -292,8 +300,9 @@ function App() {
     [tab, setTab] = useState("Requirements"),
     [modal, setModal] = useState(""),
     [query, setQuery] = useState(""),
-    [chosen, setChosen] = useState<string[]>([]),
+    [chosen, setChosen] = useState<string[]>(preset),
     [area, setArea] = useState(""),
+    [university, setUniversity] = useState(""),
     [region, setRegion] = useState(""),
     [sort, setSort] = useState(""),
     [grid, setGrid] = useState(false),
@@ -308,6 +317,7 @@ function App() {
     function change() {
       setPage(where());
       reset();
+      setChosen(preset());
       setSel(undefined);
       setMobile(false);
       setModal("");
@@ -357,6 +367,7 @@ function App() {
   function reset() {
     setQuery("");
     setArea("");
+    setUniversity("");
     setRegion("");
     setChosen([]);
     setLimit(30);
@@ -384,15 +395,18 @@ function App() {
   const result = (p: Program, k: string) => filter(p, k, g, clock);
   const list =
     page === "Shortlist" ? saved : page === "Applications" ? tracked : P;
-  const match = (s: string) =>
-    query
-      .trim()
-      .toLowerCase()
-      .split(/\s+/)
-      .every((q) => s.toLowerCase().includes(q));
+  const words = normalize(query).split(/\s+/);
+  const match = (s: string) => {
+    const haystack = normalize(s);
+    return words.every((word) => haystack.includes(word));
+  };
+  const token = query.trim().toLowerCase();
+  const exact =
+    token && P.find((p) => p.id === token || val(p, "daad") === token);
   const rows = list.filter(
     (p) =>
-      match([p.name, p.area, p.university, p.city, p.state, p.id].join(" ")) &&
+      (exact ? p.id === exact.id : match(searchText(p))) &&
+      (!university || p.university === university) &&
       (!area || area === p.area) &&
       (!region || p.state === region) &&
       chosen.every((k) => result(p, k)),
@@ -560,18 +574,44 @@ function App() {
       onChange={(e) => setRegion(e.target.value)}
     >
       <option value="">All federal states</option>
-      {unique(research.map((p) => p.state)).map((a) => (
+      {unique([...P, ...research].map((p) => p.state)).map((a) => (
         <option key={a}>{a}</option>
       ))}
     </select>
   );
+  const exportColumns = [
+    ...new Set([
+      "university",
+      ...cols,
+      "area",
+      "degree",
+      "language",
+      "season",
+      "targetIntake",
+      "intake",
+      "scope",
+      "start",
+      "end",
+      "usual",
+      "listedWindow",
+      "csEntry",
+      "subject",
+      "listedIELTS",
+      "daad",
+      "evidence",
+    ]),
+  ];
   const filters = (
     <>
       <div className="toolbar">
         {search}
         <button className="btn" onClick={() => setModal("Filters")}>
           <SlidersHorizontal />
-          Filters {chosen.length + (!!area ? 1 : 0) + (!!region ? 1 : 0) || ""}
+          Filters{" "}
+          {chosen.length +
+            Number(!!university) +
+            (!!area ? 1 : 0) +
+            (!!region ? 1 : 0) || ""}
         </button>
         {page !== "University map" && (
           <>
@@ -585,8 +625,8 @@ function App() {
               aria-label="Export CSV"
               onClick={() =>
                 csv([
-                  cols.map((k) => labels[k]),
-                  ...rows.map((p) => cols.map((k) => value(p, k))),
+                  exportColumns.map((k) => labels[k]),
+                  ...rows.map((p) => exportColumns.map((k) => value(p, k))),
                 ])
               }
             >
@@ -598,6 +638,8 @@ function App() {
       <div className="chips">
         {unique([
           "Winter confirmed",
+          "CS background listed",
+          "DAAD listings",
           "English track",
           "MOI accepted",
           "Free application",
@@ -607,13 +649,14 @@ function App() {
           <button
             key={k}
             className={chosen.includes(k) ? "chosen" : ""}
+            aria-pressed={chosen.includes(k)}
             onClick={() => toggle(k)}
           >
             {chosen.includes(k) && <Check size={13} />}
             {k}
           </button>
         ))}
-        {chosen.length || query || area || region ? (
+        {chosen.length || query || area || region || university ? (
           <button className="link" onClick={reset}>
             Clear all
           </button>
@@ -654,7 +697,13 @@ function App() {
       <Emblem p={p} />
       <span>
         <strong>{p.name}</strong>
-        <small>{p.university}</small>
+        <small>
+          {p.university} · {val(p, "degree") || "Check degree"} ·{" "}
+          {val(p, "language") || "Check language"}
+        </small>
+        {val(p, "csEntry") && (
+          <small className="cs-route">CS background listed</small>
+        )}
       </span>
     </button>
   );
@@ -669,15 +718,27 @@ function App() {
           {t === blank
             ? val(p, "testDate")
               ? "Exam registration"
-              : val(p, "usual")
-                ? "Standing dates"
-                : "Unconfirmed"
+              : val(p, "listedWindow")
+                ? "Check DAAD dates"
+                : val(p, "usual")
+                  ? "Standing dates"
+                  : "Unconfirmed"
             : t}
           <small
             className={active(s) ? "accent" : s === "Upcoming" ? "soon" : ""}
           >
-            {val(p, "testDate") ? date(val(p, "testDate")) : s}
+            {val(p, "testDate")
+              ? date(val(p, "testDate"))
+              : s === "Unconfirmed" && val(p, "season")
+                ? "DAAD · " + val(p, "season")
+                : s}
           </small>
+        </button>
+      );
+    if (k === "ielts" && !f && val(p, "listedIELTS"))
+      return (
+        <button className="datum" onClick={() => show(p)}>
+          {val(p, "listedIELTS")} · DAAD
         </button>
       );
     if (k === "evidence" || (links.includes(k) && f))
@@ -710,16 +771,19 @@ function App() {
       </button>
     );
   };
+  const campusCount = unique(rows.map((p) => p.university)).length;
   const table = !rows.length ? (
     empty
   ) : (
     <>
       <div className="between resultbar">
         <div>
-          <b>{rows.length} programmes</b>
+          <b>
+            {rows.length} {rows.length === 1 ? "programme" : "programmes"}
+          </b>
           <span>
             {" "}
-            · {unique(rows.map((p) => p.university)).length} universities
+            · {campusCount} {campusCount === 1 ? "university" : "universities"}
           </span>
         </div>
         <div className="line">
@@ -831,6 +895,7 @@ function App() {
     Explorer: "Programme explorer",
     Applications: "My applications",
     Shortlist: "My shortlist",
+    Universities: "University directory",
     "Research queue": "Research queue",
     Compare: "Compare programmes",
     Deadlines: "Deadlines",
@@ -941,6 +1006,32 @@ function App() {
             <>
               <section>
                 {filters}
+                {page === "Explorer" && (
+                  <div className="directory-link">
+                    <button className="link" onClick={() => go("Universities")}>
+                      <Landmark size={16} /> University directory{" "}
+                      <ArrowRight size={15} />
+                    </button>
+                    <a
+                      href="#WinterCS"
+                      onClick={() => {
+                        reset();
+                        setChosen([
+                          "CS background listed",
+                          "English track",
+                          "Winter confirmed",
+                        ]);
+                      }}
+                    >
+                      Confirmed winter options for CS graduates
+                    </a>
+                    <span>
+                      {chosen.includes("CS background listed")
+                        ? "A CS degree is listed as one route. Check credits, grades and language proof."
+                        : "DAAD lists general intakes. Winter confirmed uses university notices for 2027/28."}
+                    </span>
+                  </div>
+                )}
                 {page === "University map" ? (
                   <>
                     <p className="pad">
@@ -1237,6 +1328,7 @@ function App() {
               </button>
             </section>
           )}
+          {page === "Universities" && <Directory show={show} csv={csv} />}
           {page === "Research queue" && (
             <section className="pad">
               <h3>{leads.length} official-site leads</h3>
@@ -1329,6 +1421,22 @@ function App() {
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
+                <h3>DAAD coverage</h3>
+                <p>
+                  {P.filter((p) => val(p, "daad")).length} programmes link to
+                  DAAD. The{" "}
+                  <button
+                    className="link inline-flex"
+                    onClick={() => go("Universities")}
+                  >
+                    university directory
+                  </button>{" "}
+                  includes the full International Programmes institution filter
+                  from the 2026/27 edition. The subject list focuses on
+                  computing and related degrees. It is incomplete for 2027/28.
+                  DAAD dates and scores are shown separately from university
+                  checks. Only university-backed deadlines enter the calendar.
+                </p>
                 <h3>Semester intakes and deadlines</h3>
                 <p>
                   German universities generally offer winter and summer
@@ -1513,6 +1621,17 @@ function App() {
                     ))}
                   </select>
                 </div>
+                <select
+                  aria-label="University"
+                  className="w-full mb-4"
+                  value={university}
+                  onChange={(e) => setUniversity(e.target.value)}
+                >
+                  <option value="">All universities</option>
+                  {unique(P.map((p) => p.university)).map((name) => (
+                    <option key={name}>{name}</option>
+                  ))}
+                </select>
                 <div className="options">
                   {checks.map((k) => (
                     <label key={k}>
@@ -1573,7 +1692,12 @@ function App() {
               {sel.city === sel.state ? "" : " · " + sel.state}
             </p>
             <div className="line wrap">
-              <Link id={val(sel, "website")} label="Official page" />
+              {val(sel, "website") !== val(sel, "daad") && (
+                <Link id={val(sel, "website")} label="Official page" />
+              )}
+              {val(sel, "daad") && (
+                <Link id={val(sel, "daad")} label="DAAD listing" />
+              )}
               {val(sel, "form") && (
                 <Link
                   id={val(sel, "form")}
@@ -1620,10 +1744,17 @@ function App() {
             {tab === "Requirements" ? (
               <>
                 <div className="hint">
-                  Partial record · Select any documented field to see its
-                  source, date and conditions. Unconfirmed fields have no
-                  verified answer here.
+                  {sel.area} · {val(sel, "degree") || "Check degree"} · Partial
+                  record. Select any documented field to see its source, date
+                  and conditions. Unconfirmed fields have no verified answer
+                  here.
                 </div>
+                {val(sel, "csEntry") && (
+                  <p className="cs-summary">
+                    A computer science background is listed. Check the required
+                    modules, grades and language proof before applying.
+                  </p>
+                )}
                 {val(sel, "warning") && (
                   <DetailRow k="warning" p={sel} expand />
                 )}
@@ -1650,6 +1781,7 @@ function App() {
                             p={sel}
                             expand={[
                               "warning",
+                              "listedWindow",
                               "moi",
                               "end",
                               "testDate",

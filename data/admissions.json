@@ -1,0 +1,1703 @@
+{
+  "sources": {
+    "admission-si1": {
+      "title": "University of Siegen · How to apply",
+      "url": "https://www.uni-siegen.de/en/nt/elektrotechnik-informatik/eti-international-masters-in-computer-science-how-to-apply",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-unisono0": {
+      "title": "Siegen · unisono",
+      "url": "https://unisono.uni-siegen.de/",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-si4": {
+      "title": "Siegen · Prior study and language requirements",
+      "url": "https://www.uni-siegen.de/en/nt/elektrotechnik-informatik/eti-international-masters-in-computer-science-general-requirements",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-tr2": {
+      "title": "Trier · Current application dates",
+      "url": "https://www.uni-trier.de/index.php?L=2&id=62798",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-tr3": {
+      "title": "Trier · English-taught master’s applications",
+      "url": "https://www.uni-trier.de/en/studies/application-admission/application-english-taught-master-programmes",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-trfee0": {
+      "title": "Trier · International evaluation fee",
+      "url": "https://www.uni-trier.de/en/studium/zielgruppen/studienbewerber/-innen/international-applicants/evaluation-fee-for-international-students",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-treng0": {
+      "title": "Trier · English proficiency",
+      "url": "https://www.uni-trier.de/en/studies/application-admission/application-english-taught-master-programmes/proof-of-english-language-proficiency",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-trr0": {
+      "title": "Trier · Data Science",
+      "url": "https://www.uni-trier.de/studium/studienangebot/studiengaenge-von-a-z/english-taught-masters-courses/data-science-master-of-science-1-subject-study-information-en",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-trnlp0": {
+      "title": "Trier · Natural Language Processing",
+      "url": "https://www.uni-trier.de/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/computerlinguistik-und-digital-humanities/studium/studienangebot/natural-language-processing-master",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-trgs0": {
+      "title": "Trier · Geoinformatics",
+      "url": "https://www.uni-trier.de/en/studium/studienangebot/studiengaenge-von-a-z/english-taught-masters-courses/geoinformatics-master-of-science-1-subject-study-information-en",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-trast0": {
+      "title": "Trier · Applied Statistics",
+      "url": "https://www.uni-trier.de/fr/studium/studienangebot/studiengaenge-von-a-z/english-taught-masters-courses/applied-statistics-master-of-arts-1-subject-study-information-en-1",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-mob0": {
+      "title": "Bonn · Mobile Robotics admissions",
+      "url": "https://www.moro.uni-bonn.de/apply",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-st0": {
+      "title": "Stuttgart · MSc Computer Science",
+      "url": "https://www.f05.uni-stuttgart.de/en/cs/prospective-students/msc-computerscience",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-st20": {
+      "title": "Stuttgart · English evidence for CS",
+      "url": "https://www.uni-stuttgart.de/studium/studienangebot_assets/computer-science/pdf/English_language_skills_MSc_CS_01-2026.pdf#page=1",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-br0": {
+      "title": "TU Braunschweig · Data Science",
+      "url": "https://www.tu-braunschweig.de/en/data-science/prospectivestudents/",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-braun0": {
+      "title": "DAAD · TU Braunschweig language routes",
+      "url": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/detail/technical-university-braunschweig-data-science-w64805/?hec-id=w64805",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-ba0": {
+      "title": "Bamberg · International Software Systems Science",
+      "url": "https://www.uni-bamberg.de/en/ma-isosysc/admission/",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-th2": {
+      "title": "TU Hamburg · Data Science",
+      "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/international-study-programs/data-science",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-th8": {
+      "title": "TU Hamburg · International application documents",
+      "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/international-study-programs/how-and-when-to-apply/documents",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-reg0": {
+      "title": "Regensburg · Computer Science admissions",
+      "url": "https://www.uni-regensburg.de/en/informatics-data-science/study/prospective-students/msc-computer-science/application-amp-admission",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-reg1": {
+      "title": "Regensburg · Data Science admissions",
+      "url": "https://www.uni-regensburg.de/en/informatics-data-science/study/prospective-students/msc-data-science/application-admission",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-thi0": {
+      "title": "TH Ingolstadt · Artificial Intelligence",
+      "url": "https://www.thi.de/en/computer-science/degree-programmes/artificial-intelligence-msc",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-pad0": {
+      "title": "Paderborn · International CS admissions",
+      "url": "https://cs.uni-paderborn.de/en/studies/getting-started/information-for-international-students",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-hhias0": {
+      "title": "Hamburg · Intelligent Adaptive Systems",
+      "url": "https://www.uni-hamburg.de/en/campuscenter/studienangebot/studiengang.html?programID=1337095530",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-brm0": {
+      "title": "Bremen · AI admission regulations, English translation",
+      "url": "https://www.szi.uni-bremen.de/wp-content/uploads/2024/01/AO-AIIS-en-inoffiziell.pdf#page=1",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-hhias2": {
+      "title": "Hamburg · Data Science and AI admission",
+      "url": "https://www.inf.uni-hamburg.de/en/studies/master/dsai.html",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-bonnc0": {
+      "title": "Bonn · MSc Cyber Security",
+      "url": "https://www.informatik.uni-bonn.de/en/studies/master-programs/master-cyber-security",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-brm1": {
+      "title": "Bremen · International degrees",
+      "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/international-degree-programs?cHash=1f88879a54275844e5145e16fd3cbd94&sword_list%5B0%5D=their",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-w65014": {
+      "title": "TU Clausthal · Digital Technologies",
+      "url": "https://www.fakultaeten.tu-clausthal.de/en/faculty-of-mathematics/computer-science-and-mechanical-engineering/study/study-programs-in-mathematics/-computer-science/digital-techologies-msc-1",
+      "checked": "2026-12-21",
+      "manual": true
+    },
+    "admission-w74100": {
+      "title": "Kaiserslautern University of Applied Sciences · Computer Science",
+      "url": "https://hs-kl.de/en/informatik-und-mikrosystemtechnik/studiengaenge/master-computer-science",
+      "checked": "2026-12-21",
+      "manual": true
+    }
+  },
+  "programmes": {
+    "4591": {
+      "website": {
+        "value": "admission-si1",
+        "source": "admission-si1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "method": {
+        "value": "University portal",
+        "source": "admission-si1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "exam": {
+        "value": "Short online test for eligible applicants",
+        "source": "admission-si1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "interview": {
+        "value": "Possible after the test",
+        "source": "admission-si1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "direct": {
+        "value": "€0",
+        "source": "admission-si1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "fee": {
+        "value": "€0",
+        "source": "admission-si1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "Apply through unisono. Upload the latest transcript if the degree is pending. Present the final certificate at enrolment.",
+        "source": "admission-si1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "portal": {
+        "value": "admission-unisono0",
+        "source": "admission-si1",
+        "section": "Application steps",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "intake": {
+        "value": "Confirmed",
+        "source": "admission-si1",
+        "section": "Timeline 2027",
+        "note": "Winter entry only for this group. Check test invitations and language evidence in advance.",
+        "status": "Winter 2027/28"
+      },
+      "scope": {
+        "value": "Non-EU applicants",
+        "source": "admission-si1",
+        "section": "Timeline 2027",
+        "note": "Winter entry only for this group. Check test invitations and language evidence in advance.",
+        "status": "Winter 2027/28"
+      },
+      "end": {
+        "value": "2027-04-30",
+        "source": "admission-si1",
+        "section": "Timeline 2027",
+        "note": "Winter entry only for this group. Check test invitations and language evidence in advance.",
+        "status": "Winter 2027/28"
+      },
+      "start": {
+        "value": "2027-01-01",
+        "source": "admission-si1",
+        "section": "Timeline 2027",
+        "note": "Winter entry only for this group. Check test invitations and language evidence in advance.",
+        "status": "Winter 2027/28"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-si4",
+        "section": "Academic and language requirements",
+        "note": "Check how each subject maps to the selected study focus. A letter stating the teaching language is insufficient. Check the faculty’s rules for delayed test results.",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-si4",
+        "section": "Academic and language requirements",
+        "note": "Check how each subject maps to the selected study focus. A letter stating the teaching language is insufficient. Check the faculty’s rules for delayed test results.",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 88",
+        "source": "admission-si4",
+        "section": "Academic and language requirements",
+        "note": "Check how each subject maps to the selected study focus. A letter stating the teaching language is insufficient. Check the faculty’s rules for delayed test results.",
+        "status": "Standing rule"
+      },
+      "math": {
+        "value": 20,
+        "source": "admission-si4",
+        "section": "Academic and language requirements",
+        "note": "Check how each subject maps to the selected study focus. A letter stating the teaching language is insufficient. Check the faculty’s rules for delayed test results.",
+        "status": "Standing rule"
+      },
+      "theory": {
+        "value": 10,
+        "source": "admission-si4",
+        "section": "Academic and language requirements",
+        "note": "Check how each subject maps to the selected study focus. A letter stating the teaching language is insufficient. Check the faculty’s rules for delayed test results.",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "Compare 20 credits of maths, 30 of CS foundations and programming, 10 of theory, 20 of practical CS, 15 of computer engineering, 10 of project or thesis work and 18 in the chosen focus.",
+        "source": "admission-si4",
+        "section": "Academic and language requirements",
+        "note": "Check how each subject maps to the selected study focus. A letter stating the teaching language is insufficient. Check the faculty’s rules for delayed test results.",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-si4",
+        "section": "Academic and language requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "5351": {
+      "intake": {
+        "value": "Confirmed",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "scope": {
+        "value": "Non-EU applicants · English-taught master’s",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "end": {
+        "value": "2027-05-31",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "start": {
+        "value": "2027-05-04",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "instructions": {
+        "value": "admission-tr3",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "method": {
+        "value": "PORTA",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "Register in PORTA, upload evidence and check whether an evaluation fee applies.",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "processing": {
+        "value": "€70 once for international credential evaluation, unless exempt",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "ua": {
+        "value": "No",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "C1",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 80 · official score report sent directly",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "validity": {
+        "value": "Test within three years",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "online": {
+        "value": "IELTS Academic Online accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "website": {
+        "value": "admission-trr0",
+        "source": "admission-trr0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "For a CS degree, the normal grade threshold is 1.7. Grades from 1.8 to 2.2 receive individual review. Other disciplines have different rules.",
+        "source": "admission-trr0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-trr0",
+        "section": "Programme and application requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "6304": {
+      "intake": {
+        "value": "Confirmed",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "scope": {
+        "value": "Non-EU applicants · English-taught master’s",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "end": {
+        "value": "2027-05-31",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "start": {
+        "value": "2027-05-04",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "instructions": {
+        "value": "admission-tr3",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "method": {
+        "value": "PORTA",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "Register in PORTA, upload evidence and check whether an evaluation fee applies.",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "processing": {
+        "value": "€70 once for international credential evaluation, unless exempt",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "ua": {
+        "value": "No",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "C1",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 80 · official score report sent directly",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "validity": {
+        "value": "Test within three years",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "online": {
+        "value": "IELTS Academic Online accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "website": {
+        "value": "admission-trgs0",
+        "source": "admission-trgs0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "A geoinformatics degree or an equivalent qualification, grade 3.0 or better, and a motivation letter. The board decides equivalence individually.",
+        "source": "admission-trgs0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      }
+    },
+    "7708": {
+      "intake": {
+        "value": "Confirmed",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "scope": {
+        "value": "Non-EU applicants · English-taught master’s",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "end": {
+        "value": "2027-05-31",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "start": {
+        "value": "2027-05-04",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "instructions": {
+        "value": "admission-tr3",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "method": {
+        "value": "PORTA",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "Register in PORTA, upload evidence and check whether an evaluation fee applies.",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "processing": {
+        "value": "€70 once for international credential evaluation, unless exempt",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "ua": {
+        "value": "No",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "C1",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 80 · official score report sent directly",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "validity": {
+        "value": "Test within three years",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "online": {
+        "value": "IELTS Academic Online accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "website": {
+        "value": "admission-trnlp0",
+        "source": "admission-trnlp0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "CS route requires a German grade of 2.3 or better plus 20 credits in linguistics, communication or media studies.",
+        "source": "admission-trnlp0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-trnlp0",
+        "section": "Programme and application requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "4679": {
+      "intake": {
+        "value": "Confirmed",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "scope": {
+        "value": "Non-EU applicants · English-taught master’s",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "end": {
+        "value": "2027-05-31",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "start": {
+        "value": "2027-05-04",
+        "source": "admission-tr2",
+        "section": "Winter 2027/28 · admission-free courses including ETM",
+        "note": "The dated central schedule takes priority over the generic 1 May opening. Check programme restrictions before applying.",
+        "status": "Winter 2027/28"
+      },
+      "instructions": {
+        "value": "admission-tr3",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "method": {
+        "value": "PORTA",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "Register in PORTA, upload evidence and check whether an evaluation fee applies.",
+        "source": "admission-tr3",
+        "section": "Application and enrolment",
+        "note": "Use the university’s PORTA system. Mail documents only if requested.",
+        "status": "Standing rule"
+      },
+      "processing": {
+        "value": "€70 once for international credential evaluation, unless exempt",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "ua": {
+        "value": "No",
+        "source": "admission-trfee0",
+        "section": "International certificates",
+        "note": "One payment covers multiple Trier programmes. Check exemptions before paying.",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "C1",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 80 · official score report sent directly",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "validity": {
+        "value": "Test within three years",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "online": {
+        "value": "IELTS Academic Online accepted",
+        "source": "admission-treng0",
+        "section": "Test results and exemptions",
+        "note": "An MOI letter alone is insufficient. The limited exemptions include recent study in specific countries. Check the full list.",
+        "status": "Standing rule"
+      },
+      "website": {
+        "value": "admission-trast0",
+        "source": "admission-trast0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ects": {
+        "value": 180,
+        "source": "admission-trast0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "For a related degree the normal requirement is a grade of 2.0 and 30 quantitative credits. The board assesses relatedness and grades of 2.1 to 2.5 individually.",
+        "source": "admission-trast0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      }
+    },
+    "9921": {
+      "intake": {
+        "value": "Confirmed",
+        "source": "admission-mob0",
+        "section": "Application period",
+        "note": "The department states early January without an exact opening day. Confirm the opening in the portal.",
+        "status": "Winter 2027/28"
+      },
+      "scope": {
+        "value": "Non-EU/EEA citizens",
+        "source": "admission-mob0",
+        "section": "Application period",
+        "note": "The department states early January without an exact opening day. Confirm the opening in the portal.",
+        "status": "Winter 2027/28"
+      },
+      "end": {
+        "value": "2027-05-31",
+        "source": "admission-mob0",
+        "section": "Application period",
+        "note": "The department states early January without an exact opening day. Confirm the opening in the portal.",
+        "status": "Winter 2027/28"
+      },
+      "website": {
+        "value": "admission-mob0",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "grade": {
+        "value": "2.0",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "A CS or related degree with 24 maths credits, 6 programming credits, 26 additional credits in the listed areas and a thesis or equivalent worth 10 credits.",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "math": {
+        "value": 24,
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "programming": {
+        "value": 6,
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "thesis": {
+        "value": 10,
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "C1",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 7,
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 95 or 5 on the new scale",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "gre": {
+        "value": "Requested for non-European degrees. Recommended scores are Q160, V145 and writing 3.",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-mob0",
+        "section": "Programme and application requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "4439": {
+      "website": {
+        "value": "admission-st0",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "CS, software engineering or a close equivalent lasting at least six semesters. Admission depends on the academic record.",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "years": {
+        "value": "Yes",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "usual": {
+        "value": "All applicants · 15 January deadline for winter",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "method": {
+        "value": "C@MPUS",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "Complete the supplementary application and upload its PDF to C@MPUS.",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "interview": {
+        "value": "Possible",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "exam": {
+        "value": "Possible",
+        "source": "admission-st0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-st20",
+        "section": "English proficiency from 2026",
+        "note": "An English-taught degree is insufficient by itself. A separate citizenship and education exemption applies to specific countries.",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 7,
+        "source": "admission-st20",
+        "section": "English proficiency from 2026",
+        "note": "An English-taught degree is insufficient by itself. A separate citizenship and education exemption applies to specific countries.",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "C1",
+        "source": "admission-st20",
+        "section": "English proficiency from 2026",
+        "note": "An English-taught degree is insufficient by itself. A separate citizenship and education exemption applies to specific countries.",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "95 or 5 from 2026",
+        "source": "admission-st20",
+        "section": "English proficiency from 2026",
+        "note": "An English-taught degree is insufficient by itself. A separate citizenship and education exemption applies to specific countries.",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-st0",
+        "section": "Admission requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "7660": {
+      "website": {
+        "value": "admission-br0",
+        "source": "admission-br0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "A mathematics or CS background with at least 25 ECTS of basic mathematics. Review subject equivalence and English documentation.",
+        "source": "admission-br0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "math": {
+        "value": 25,
+        "source": "admission-br0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "usual": {
+        "value": "Non-EU foreign applicant quota · 1 February – 15 March",
+        "source": "admission-br0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "proof": {
+        "value": "English-only degree of at least two years listed as one route",
+        "source": "admission-braun0",
+        "section": "Admission requirements",
+        "note": "DAAD describes a degree taught exclusively in English lasting at least two years. Ask the university which documents establish this. A standalone MOI letter has not been confirmed.",
+        "status": "DAAD listing"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-braun0",
+        "section": "Admission requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "DAAD listing"
+      }
+    },
+    "4521": {
+      "website": {
+        "value": "admission-ba0",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ects": {
+        "value": 180,
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "grade": {
+        "value": "2.0",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "years": {
+        "value": "Yes",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 90",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "german": {
+        "value": "A1 by the end of semester two",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "At least 115 ECTS covering maths and theory (34), programming and algorithms (33), computing systems (36) and further CS or maths (12).",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "gre": {
+        "value": "If the degree is from a non-signatory of the Lisbon Recognition Convention and the German grade is worse than 1.5, provide GRE V153, Q164 and writing 4 or GATE 500.",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "usual": {
+        "value": "Portal opens around mid-May for winter",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-ba0",
+        "section": "Programme and application requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "9040": {
+      "website": {
+        "value": "admission-th2",
+        "source": "admission-th2",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "Data science or equivalent training with substantial mathematics and CS. Check the programme-specific requirements.",
+        "source": "admission-th2",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "usual": {
+        "value": "Non-EU without EU residence rights · 1 December – 1 March, including the pre-check",
+        "source": "admission-th2",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-th8",
+        "section": "Proof of English",
+        "note": "Exemptions depend on the country of qualification. A degree taught in English elsewhere is insufficient by itself.",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Conditional",
+        "source": "admission-th8",
+        "section": "Proof of English",
+        "note": "Exemptions depend on the country of qualification. A degree taught in English elsewhere is insufficient by itself.",
+        "status": "Standing rule"
+      },
+      "malaysia": {
+        "value": "No",
+        "source": "admission-th8",
+        "section": "Proof of English",
+        "note": "Exemptions depend on the country of qualification. A degree taught in English elsewhere is insufficient by itself.",
+        "status": "Standing rule"
+      },
+      "gre": {
+        "value": "No",
+        "source": "admission-th8",
+        "section": "Proof of English",
+        "note": "Exemptions depend on the country of qualification. A degree taught in English elsewhere is insufficient by itself.",
+        "status": "Standing rule"
+      }
+    },
+    "9856": {
+      "website": {
+        "value": "admission-reg0",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "grade": {
+        "value": "2.5",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ects": {
+        "value": 180,
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "years": {
+        "value": "Yes",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "Computing theory, engineering and practical CS each carry 12 ECTS. Add 24 further CS and 18 maths credits. Admission may be possible with 60 of 78, with make-up work.",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "B2",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "alternative": {
+        "value": "A final thesis written in English can establish proficiency. English-medium study alone is insufficient.",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "gre": {
+        "value": "Q164 for first degrees outside Lisbon Recognition Convention signatory countries",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ua": {
+        "value": "Yes",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "vpd": {
+        "value": "Yes",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "For foreign qualifications, obtain a uni-assist VPD and apply to the university with the curricular analysis.",
+        "source": "admission-reg0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      }
+    },
+    "9858": {
+      "website": {
+        "value": "admission-reg1",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "grade": {
+        "value": "2.5",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ects": {
+        "value": 180,
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "years": {
+        "value": "Yes",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "18 ECTS in data science, statistics or ML, 18 maths, 6 programming and 12 related. The university may allow 30 of 54 with make-up work.",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Not accepted",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "B2",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "alternative": {
+        "value": "A final thesis written in English can establish proficiency. English-medium study alone is insufficient.",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "gre": {
+        "value": "Q164 for first degrees outside Lisbon Recognition Convention signatory countries",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ua": {
+        "value": "Yes",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "vpd": {
+        "value": "Yes",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "steps": {
+        "value": "For foreign qualifications, obtain a uni-assist VPD and apply to the university with the curricular analysis.",
+        "source": "admission-reg1",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      }
+    },
+    "9704": {
+      "website": {
+        "value": "admission-thi0",
+        "source": "admission-thi0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "CS and other technical degrees are considered. Document skills in AI, machine learning and deep learning.",
+        "source": "admission-thi0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ects": {
+        "value": 210,
+        "source": "admission-thi0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "bridge": {
+        "value": "Up to 30 credits from additional study or qualifying experience outside the degree. Supply evidence by the application deadline.",
+        "source": "admission-thi0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "B2",
+        "source": "admission-thi0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "exam": {
+        "value": "Aptitude assessment based on submitted work",
+        "source": "admission-thi0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-thi0",
+        "section": "Programme and application requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "5616": {
+      "website": {
+        "value": "admission-pad0",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "CS or comparable degree with 20 credits of software engineering, 20 theory, 15 computer engineering and 15 maths.",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "math": {
+        "value": 15,
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "theory": {
+        "value": 20,
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "pte": {
+        "value": "75",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 80",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "moi": {
+        "value": "Conditional",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "proof": {
+        "value": "English-medium study alone is insufficient. The degree country must also have English as an official language.",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "gre": {
+        "value": "GRE Q157 and writing 4, or dMat Computer Science at 50%. A German grade strictly better than 1.8 can qualify for exemption.",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "usual": {
+        "value": "International applicants · 31 May winter deadline",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-pad0",
+        "section": "Programme and application requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "4350": {
+      "website": {
+        "value": "admission-hhias0",
+        "source": "admission-hhias0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "CS or a related degree including 60 ECTS in core computing.",
+        "source": "admission-hhias0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "cs": {
+        "value": 60,
+        "source": "admission-hhias0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "usual": {
+        "value": "15 February – 31 March for winter",
+        "source": "admission-hhias0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ielts": {
+        "value": 6.5,
+        "source": "admission-hhias0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "toefl": {
+        "value": "iBT 90",
+        "source": "admission-hhias0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-hhias0",
+        "section": "Programme and application requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "w70018": {
+      "website": {
+        "value": "admission-brm0",
+        "source": "admission-brm0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "Computer science is listed among qualifying disciplines. Check 90 credits in computing and equivalence to a 180-credit degree.",
+        "source": "admission-brm0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "ects": {
+        "value": 180,
+        "source": "admission-brm0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "cs": {
+        "value": 90,
+        "source": "admission-brm0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "cefr": {
+        "value": "C1 · check timing of proof",
+        "source": "admission-brm0",
+        "section": "Programme and application requirements",
+        "note": "",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-brm0",
+        "section": "Section 1",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      },
+      "degree": {
+        "value": "MSc",
+        "source": "admission-brm1",
+        "section": "Artificial Intelligence and Intelligent Systems",
+        "note": "The university lists MSc. DAAD lists MA for this same programme. Confirm the award with Bremen.",
+        "status": "Standing rule"
+      }
+    },
+    "w73355": {
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-hhias2",
+        "section": "Minimum requirements",
+        "note": "Check the subject requirements, grades and language evidence for this route.",
+        "status": "Standing rule"
+      }
+    },
+    "w69080": {
+      "proof": {
+        "value": "English study path confirmed by the department. Check the required certificate.",
+        "source": "admission-bonnc0",
+        "section": "Language of instruction",
+        "note": "DAAD lists German as the main language. The department explicitly confirms an all-English study path.",
+        "status": "Standing rule"
+      }
+    },
+    "w65014": {
+      "website": {
+        "value": "admission-w65014",
+        "source": "admission-w65014",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      },
+      "language": {
+        "value": "English & German",
+        "source": "admission-w65014",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      },
+      "german": {
+        "value": "B1 German with B2 English, or B2 German with B1 English",
+        "source": "admission-w65014",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      },
+      "subject": {
+        "value": "The faculty assesses academic aptitude. Check subject credits including agile project work and software development.",
+        "source": "admission-w65014",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      }
+    },
+    "w74100": {
+      "website": {
+        "value": "admission-w74100",
+        "source": "admission-w74100",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      },
+      "language": {
+        "value": "English & German",
+        "source": "admission-w74100",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      },
+      "german": {
+        "value": "Check the language rules for your study model. The department requires some German even for English models.",
+        "source": "admission-w74100",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      },
+      "csEntry": {
+        "value": "CS background listed",
+        "source": "admission-w74100",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      },
+      "bridge": {
+        "value": "210 credits, with a conditional route for 180 credits. Verify availability for the dual study model.",
+        "source": "admission-w74100",
+        "section": "Programme and entry requirements",
+        "note": "Check the specific study model, required credits and proof of both languages.",
+        "status": "Standing rule"
+      }
+    }
+  }
+}
