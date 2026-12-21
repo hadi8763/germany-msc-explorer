@@ -57,7 +57,10 @@ for k,s in found.items():
  if s.get('hash') and s['hash']==old.get('hash') and s['final']==old.get('final'):continue
  flags=[]
  for p in programmes:
-  fields={a:f['value'] for a,f in p['fields'].items() if k in (f['source'],f['value'])}
+  fields={
+   a:dict(applicants=f['value'],**f['period']) if 'period' in f else f['value']
+   for a,f in p['fields'].items() if k in (f['source'],f['value'])
+  }
   if fields: flags.append(dict(id=p['id'],university=p['university'],programme=p['name'],previous=fields))
  report[k]=dict(url=sources[k]['url'],records=flags,change=s.get('error') or ('Source changed' if old else 'Baseline pending'),removed=[l for l in old.get('signals',[]) if l not in s.get('signals',[])],detected=[l for l in s.get('signals',[]) if l not in old.get('signals',[])],status='Review required')
 save('report.json',dict(scanned=now,issues=report))

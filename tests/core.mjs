@@ -17,8 +17,24 @@ test("Review prevents automatic opening", () =>
     phase({ ...find("ham-ds"), review: true }, "2027-02-20 12:00"),
     "Review required",
   ));
-test("Second round restricted", () =>
-  assert.equal(phase(find("bonn-cs"), "2027-06-20 12:00"), "Closed"));
+test("Bonn's EEA dates do not extend the non-EEA application period", () => {
+  for (const id of ["bonn-cs", "bonn-ai", "bonn-cy"]) {
+    const p = find(id);
+    assert.equal(p.fields.scope.value, "Non-EEA applicants");
+    assert.equal(phase(p, "2027-04-05 12:00"), "Open");
+    assert.equal(phase(p, "2027-05-01 12:00"), "Due today");
+    assert.equal(phase(p, "2027-06-20 12:00"), "Closed");
+    assert.equal(p.fields.otherApplicants.value, "EEA applicants only");
+    assert.deepEqual(p.fields.otherApplicants.period, {
+      start: "2027-06-15",
+      end: "2027-07-15",
+    });
+  }
+});
+test("Restricted or recurring dates never imply a confirmed winter deadline", () => {
+  assert.equal(phase(find("rub-cs"), "2027-04-20 12:00"), "Review required");
+  assert.equal(phase(find("saar-cs"), "2027-05-01 12:00"), "Unconfirmed");
+});
 test("10 am opening", () =>
   assert.equal(phase(find("fau-ai"), "2027-02-15 09:59"), "Upcoming"));
 test("Due date is distinguished from confirmed open status", () =>

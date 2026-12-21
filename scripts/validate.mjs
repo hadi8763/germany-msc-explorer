@@ -21,6 +21,11 @@ function checkUrl(s) {
 function date(x) {
   assert.equal(new Date(x).toISOString().slice(0, 10), x);
 }
+function winterDate(x, status) {
+  date(x);
+  assert.equal(status, "Winter 2027/28");
+  assert(x >= "2026-01-01" && x < "2028-01-01");
+}
 unique(progs.map((p) => p.id));
 unique(progs.map((p) => p.name + p.university));
 unique(leads.map((l) => l.url));
@@ -55,15 +60,16 @@ for (const p of progs) {
       ].includes(k)
     )
       assert(src[f.value]);
-    if (["start", "end", "testDate", "secondOpen", "secondClose"].includes(k)) {
-      date(f.value);
-      assert.equal(f.status, "Winter 2027/28");
-      assert(f.value >= "2026-01-01" && f.value < "2028-01-01");
+    if (["start", "end", "testDate"].includes(k)) winterDate(f.value, f.status);
+    if (f.period) {
+      assert.equal(k, "otherApplicants");
+      assert(f.value && f.note, p.id + " missing eligibility conditions");
+      winterDate(f.period.start, f.status);
+      winterDate(f.period.end, f.status);
+      assert(f.period.start <= f.period.end);
     }
   }
   if (v("start") && v("end")) assert(v("start") <= v("end"));
-  if (v("secondOpen"))
-    assert(v("secondClose") >= v("secondOpen") && v("secondScope"));
   if (v("free") === "Yes")
     assert(v("fee") === "€0" && v("ua") === "No" && v("vpd") === "No");
   if (v("verified") === "Yes")

@@ -4,6 +4,7 @@ import monitor from "../data/monitor.json";
 import { phase, active, val, days, grade } from "./core.mjs";
 export interface Fact {
   value: string | number;
+  period?: { start: string; end: string };
   source: string;
   section: string;
   status: string;
@@ -44,6 +45,7 @@ export const P: Program[] = (data as unknown as Program[]).map((p) => ({
   ...p,
   review: Object.values(p.fields).some(flagged),
 }));
+export const targetIntake = "Winter 2027/28";
 export const labels: Record<string, string> = {
   num: "#",
   university: "University",
@@ -54,14 +56,11 @@ export const labels: Record<string, string> = {
   kind: "Public / private",
   degree: "Degree",
   language: "Teaching language",
-  intake: "Winter 2027/28",
-  start: "Opens",
+  targetIntake: "Target intake",
+  intake: "Intake status",
+  start: "Applications open",
   end: "Deadline",
-  secondOpen: "Second opens",
-  secondClose: "Second deadline",
-  secondScope: "Second round rules",
-  rounds: "Rounds",
-  extraRound: "Further rounds",
+  otherApplicants: "Other applicant groups",
   nonEU: "Non-EU deadline",
   remaining: "Days left",
   status: "Status",
@@ -154,8 +153,8 @@ export const links = [
   "handbook",
 ];
 export const sections: Record<string, string[]> = {
-  "Dates and rounds":
-    "intake scope start end opensAt closeTime rounds secondOpen secondClose secondScope extraRound usual rolling decision commence testDate examPeriod vpdDate enrol fundDate".split(
+  [`${targetIntake} · Application dates`]:
+    "intake scope start end opensAt closeTime otherApplicants usual rolling decision commence testDate examPeriod vpdDate enrol fundDate".split(
       " ",
     ),
   Language:
@@ -182,6 +181,11 @@ export const date = (s: string) =>
         timeZone: "UTC",
       })
     : "Unconfirmed";
+export function displayFact(f: Fact) {
+  const v = String(f.value);
+  if (f.period) return `${v} · ${date(f.period.start)} – ${date(f.period.end)}`;
+  return /^\d{4}-\d\d-\d\d$/.test(v) ? date(v) : v.replaceAll("|", " · ");
+}
 export const checks = [
   "Winter confirmed",
   "Open now",

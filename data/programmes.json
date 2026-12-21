@@ -39,49 +39,42 @@
         "value": "Confirmed",
         "source": "x5",
         "section": "DSAI Application Period • FAQ",
-        "note": "One annual round, all nationalities. The cycle-specific notice gives 23:59 CEST.",
+        "note": "The same application period applies to all nationalities. The 2027 notice gives a closing time of 23:59 CEST.",
         "status": "Winter 2027/28"
       },
       "scope": {
         "value": "All applicants",
         "source": "x5",
         "section": "DSAI Application Period • FAQ",
-        "note": "One annual round, all nationalities. The cycle-specific notice gives 23:59 CEST.",
-        "status": "Winter 2027/28"
-      },
-      "rounds": {
-        "value": "Single application window",
-        "source": "x5",
-        "section": "DSAI Application Period • FAQ",
-        "note": "One annual round, all nationalities. The cycle-specific notice gives 23:59 CEST.",
+        "note": "The same application period applies to all nationalities. The 2027 notice gives a closing time of 23:59 CEST.",
         "status": "Winter 2027/28"
       },
       "time": {
         "value": "23:59",
         "source": "x5",
         "section": "DSAI Application Period • FAQ",
-        "note": "One annual round, all nationalities. The cycle-specific notice gives 23:59 CEST.",
+        "note": "The same application period applies to all nationalities. The 2027 notice gives a closing time of 23:59 CEST.",
         "status": "Winter 2027/28"
       },
       "closeTime": {
         "value": "23:59 CEST",
         "source": "x5",
         "section": "DSAI Application Period • FAQ",
-        "note": "One annual round, all nationalities. The cycle-specific notice gives 23:59 CEST.",
+        "note": "The same application period applies to all nationalities. The 2027 notice gives a closing time of 23:59 CEST.",
         "status": "Winter 2027/28"
       },
       "start": {
         "value": "2027-02-15",
         "source": "x5",
         "section": "DSAI Application Period • FAQ",
-        "note": "One annual round, all nationalities. The cycle-specific notice gives 23:59 CEST.",
+        "note": "The same application period applies to all nationalities. The 2027 notice gives a closing time of 23:59 CEST.",
         "status": "Winter 2027/28"
       },
       "end": {
         "value": "2027-03-31",
         "source": "x5",
         "section": "DSAI Application Period • FAQ",
-        "note": "One annual round, all nationalities. The cycle-specific notice gives 23:59 CEST.",
+        "note": "The same application period applies to all nationalities. The 2027 notice gives a closing time of 23:59 CEST.",
         "status": "Winter 2027/28"
       },
       "method": {
@@ -1173,63 +1166,35 @@
         "value": "Confirmed",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "scope": {
-        "value": "First round • non-EEA",
+        "value": "Non-EEA applicants",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "rounds": {
-        "value": "Two windows",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondOpen": {
-        "value": "2027-06-15",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondClose": {
-        "value": "2027-07-15",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondScope": {
-        "value": "EEA only, including qualifying exceptions",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "decision": {
         "value": "Target 15 June for non-EEA",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "start": {
         "value": "2027-04-01",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "end": {
         "value": "2027-05-01",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "method": {
@@ -1343,6 +1308,17 @@
         "section": "Formal prerequisites",
         "note": "Meet each minimum separately. The thesis is normally at least 750 lines of scientific text. Programming excludes internships, theses, hardware and OS.",
         "status": "Standing rule"
+      },
+      "otherApplicants": {
+        "value": "EEA applicants only",
+        "source": "bonnd",
+        "section": "Start of studies in winter semester 2027/2028",
+        "note": "Bonn includes EEA citizens and applicants who complete a bachelor’s or master’s degree at an EEA university by 30 September 2027. Some family members of EEA citizens may also qualify.",
+        "status": "Winter 2027/28",
+        "period": {
+          "start": "2027-06-15",
+          "end": "2027-07-15"
+        }
       }
     }
   },
@@ -1386,63 +1362,35 @@
         "value": "Confirmed",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "scope": {
-        "value": "First round • non-EEA",
+        "value": "Non-EEA applicants",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "rounds": {
-        "value": "Two windows",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondOpen": {
-        "value": "2027-06-15",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondClose": {
-        "value": "2027-07-15",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondScope": {
-        "value": "EEA only, including qualifying exceptions",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "decision": {
         "value": "Target 15 June for non-EEA",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "start": {
         "value": "2027-04-01",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "end": {
         "value": "2027-05-01",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "method": {
@@ -1556,6 +1504,17 @@
         "section": "Formal prerequisites",
         "note": "Meet each minimum separately. The thesis is normally at least 750 lines of scientific text. Programming excludes internships, theses, hardware and OS.",
         "status": "Standing rule"
+      },
+      "otherApplicants": {
+        "value": "EEA applicants only",
+        "source": "bonnd",
+        "section": "Start of studies in winter semester 2027/2028",
+        "note": "Bonn includes EEA citizens and applicants who complete a bachelor’s or master’s degree at an EEA university by 30 September 2027. Some family members of EEA citizens may also qualify.",
+        "status": "Winter 2027/28",
+        "period": {
+          "start": "2027-06-15",
+          "end": "2027-07-15"
+        }
       }
     }
   },
@@ -1599,63 +1558,35 @@
         "value": "Confirmed",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "scope": {
-        "value": "First round • non-EEA",
+        "value": "Non-EEA applicants",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "rounds": {
-        "value": "Two windows",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondOpen": {
-        "value": "2027-06-15",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondClose": {
-        "value": "2027-07-15",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
-        "status": "Winter 2027/28"
-      },
-      "secondScope": {
-        "value": "EEA only, including qualifying exceptions",
-        "source": "bonnd",
-        "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "decision": {
         "value": "Target 15 June for non-EEA",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "start": {
         "value": "2027-04-01",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "end": {
         "value": "2027-05-01",
         "source": "bonnd",
         "section": "Start of studies in winter semester 2027/2028",
-        "note": "The second round is EEA-only. EEA graduates by 30 September and certain family members may count. The first window is the relevant one for a non-EEA citizen with a Malaysian degree.",
+        "note": "Apply by 1 May 2027 if you do not qualify for EEA status. EEA applicants can also apply during this period.",
         "status": "Winter 2027/28"
       },
       "method": {
@@ -1776,6 +1707,17 @@
         "section": "Formal prerequisites",
         "note": "Meet each minimum separately. The thesis is normally at least 750 lines of scientific text. Programming excludes internships, theses, hardware and OS.",
         "status": "Standing rule"
+      },
+      "otherApplicants": {
+        "value": "EEA applicants only",
+        "source": "bonnd",
+        "section": "Start of studies in winter semester 2027/2028",
+        "note": "Bonn includes EEA citizens and applicants who complete a bachelor’s or master’s degree at an EEA university by 30 September 2027. Some family members of EEA citizens may also qualify.",
+        "status": "Winter 2027/28",
+        "period": {
+          "start": "2027-06-15",
+          "end": "2027-07-15"
+        }
       }
     }
   },
@@ -3259,13 +3201,6 @@
         "note": "Recurring early and late cutoffs, not intake-specific calendar dates.",
         "status": "Standing rule"
       },
-      "rounds": {
-        "value": "Early and late deadlines",
-        "source": "r12",
-        "section": "At a glance",
-        "note": "Recurring early and late cutoffs, not intake-specific calendar dates.",
-        "status": "Standing rule"
-      },
       "cefr": {
         "value": "C1",
         "source": "r12",
@@ -3395,13 +3330,6 @@
         "note": "Recurring early and late cutoffs, not intake-specific calendar dates.",
         "status": "Standing rule"
       },
-      "rounds": {
-        "value": "Early and late deadlines",
-        "source": "x8",
-        "section": "At a glance",
-        "note": "Recurring early and late cutoffs, not intake-specific calendar dates.",
-        "status": "Standing rule"
-      },
       "cefr": {
         "value": "C1",
         "source": "x8",
@@ -3526,13 +3454,6 @@
       },
       "semester": {
         "value": "Separate semester fee",
-        "source": "x9",
-        "section": "At a glance",
-        "note": "Recurring early and late cutoffs, not intake-specific calendar dates.",
-        "status": "Standing rule"
-      },
-      "rounds": {
-        "value": "Early and late deadlines",
         "source": "x9",
         "section": "At a glance",
         "note": "Recurring early and late cutoffs, not intake-specific calendar dates.",
@@ -3845,28 +3766,28 @@
         "value": "1 Apr – 31 May uni-assist • 15 Apr – 31 May direct",
         "source": "r13",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "method": {
         "value": "Check application guide",
         "source": "r13",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "german": {
         "value": "A1 by end of first year",
         "source": "r13",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "cefr": {
         "value": "B2 English route",
         "source": "r13",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "moi": {
@@ -4002,28 +3923,28 @@
         "value": "1 Apr – 31 May uni-assist • 15 Apr – 31 May direct",
         "source": "x3",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "method": {
         "value": "Check application guide",
         "source": "x3",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "german": {
         "value": "A1 by end of first year",
         "source": "x3",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "cefr": {
         "value": "B2 English route",
         "source": "x3",
         "section": "Application periods",
-        "note": "These are different routes, not two calls. Follow the guide to select yours.",
+        "note": "Check the programme guide to see whether to apply directly or via uni-assist. The opening date depends on the route.",
         "status": "Standing rule"
       },
       "docs": {
@@ -5167,31 +5088,24 @@
         "status": "Standing rule"
       },
       "warning": {
-        "value": "Later round restricted",
+        "value": "Check eligibility for the April deadline",
         "source": "r0",
         "section": "Deadlines and next portal opening",
-        "note": "The April 2027 date appears under EU applicants. For non-EU applicants the next listed start is Winter 2028/29. Check Lisbon Convention status.",
+        "note": "The portal lists 30 April 2027 for EU applicants. Check the Lisbon Convention rules for your degree. The next listed non-EU intake is Winter 2028/29.",
         "status": "Conditional"
       },
       "intake": {
         "value": "Check restrictions",
         "source": "r0",
         "section": "Deadlines and next portal opening",
-        "note": "The April 2027 date appears under EU applicants. For non-EU applicants the next listed start is Winter 2028/29. Check Lisbon Convention status.",
+        "note": "The portal lists 30 April 2027 for EU applicants. Check the Lisbon Convention rules for your degree. The next listed non-EU intake is Winter 2028/29.",
         "status": "Conditional"
       },
       "usual": {
         "value": "15 Dec of preceding year • main deadline",
         "source": "r0",
         "section": "Deadlines and next portal opening",
-        "note": "The April 2027 date appears under EU applicants. For non-EU applicants the next listed start is Winter 2028/29. Check Lisbon Convention status.",
-        "status": "Conditional"
-      },
-      "secondScope": {
-        "value": "30 April restricted. Do not assume eligibility.",
-        "source": "r0",
-        "section": "Deadlines and next portal opening",
-        "note": "The April 2027 date appears under EU applicants. For non-EU applicants the next listed start is Winter 2028/29. Check Lisbon Convention status.",
+        "note": "The portal lists 30 April 2027 for EU applicants. Check the Lisbon Convention rules for your degree. The next listed non-EU intake is Winter 2028/29.",
         "status": "Conditional"
       },
       "years": {
@@ -5249,6 +5163,13 @@
         "section": "Application documents",
         "note": "",
         "status": "Standing rule"
+      },
+      "otherApplicants": {
+        "value": "EU applicants · 30 Apr 2027 (restrictions apply)",
+        "source": "r0",
+        "section": "Deadlines and next portal opening",
+        "note": "The portal lists 30 April 2027 for EU applicants. Check the Lisbon Convention rules for your degree. The next listed non-EU intake is Winter 2028/29.",
+        "status": "Conditional"
       }
     }
   },
@@ -5320,42 +5241,42 @@
         "value": "CS or related degree with 60 ECTS equivalent to TU Darmstadt computer science core subjects.",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "cs": {
         "value": 60,
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "ects": {
         "value": 180,
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "grade": {
         "value": "Content-based",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "instructions": {
         "value": "tudaguide",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "steps": {
         "value": "Choose one department programme, then upload documents to TUCaN.",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "method": {
@@ -5442,42 +5363,42 @@
         "value": "CS or related degree with 60 ECTS equivalent to TU Darmstadt computer science core subjects.",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "cs": {
         "value": 60,
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "ects": {
         "value": 180,
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "grade": {
         "value": "Content-based",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "instructions": {
         "value": "tudaguide",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "steps": {
         "value": "Choose one department programme, then upload documents to TUCaN.",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "method": {
@@ -5564,42 +5485,42 @@
         "value": "CS or related degree with 60 ECTS equivalent to TU Darmstadt computer science core subjects.",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "cs": {
         "value": 60,
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "ects": {
         "value": 180,
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "grade": {
         "value": "Content-based",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "instructions": {
         "value": "tudaguide",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "steps": {
         "value": "Choose one department programme, then upload documents to TUCaN.",
         "source": "tudaguide",
         "section": "Academic eligibility",
-        "note": "Only one application per round across Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
+        "note": "Choose one programme per application period from Computer Science, AI and Machine Learning, and IT Security. Check entrance exam rules.",
         "status": "Standing rule"
       },
       "method": {

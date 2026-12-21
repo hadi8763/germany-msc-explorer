@@ -48,6 +48,8 @@ import {
 import {
   P,
   S,
+  targetIntake,
+  displayFact,
   labels,
   sections,
   links,
@@ -250,10 +252,8 @@ function DetailRow({
         <b>
           {links.includes(k) ? (
             <Link id={v} label="Open link" />
-          ) : /^\d{4}-/.test(v) ? (
-            date(v)
           ) : (
-            v.replaceAll("|", " · ")
+            displayFact(f)
           )}
         </b>
         <FileCheck2 aria-label="View evidence" size={15} />
@@ -403,6 +403,7 @@ function App() {
       state = phase(p, clock),
       end = val(p, "end");
     if (k === "num") return String(P.indexOf(p) + 1);
+    if (k === "targetIntake") return targetIntake;
     if (k === "status") return state;
     if (k === "nonEU")
       return end &&
@@ -432,11 +433,7 @@ function App() {
     if (k === "evidence") return S[p.fields.website.source].url;
     if (k in p) return String(p[k as keyof Program]);
     if (w == null) return blank;
-    return links.includes(k)
-      ? url(w)
-      : /^\d{4}-\d\d-\d\d$/.test(w)
-        ? date(w)
-        : String(w).replaceAll("|", " · ");
+    return links.includes(k) ? url(w) : displayFact(p.fields[k]);
   };
   if (sort) {
     const k = sort.replace("-", ""),
@@ -862,7 +859,11 @@ function App() {
           <span className="crumb">Master’s admissions</span>
           <div className="spacer" />
           <div className="season">
-            <Snowflake size={16} /> Winter 2027/28
+            <Snowflake size={16} />
+            <span>
+              {targetIntake}
+              <span className="desktop"> intake</span>
+            </span>
           </div>
           <button aria-label="Theme" onClick={() => setDark(!dark)}>
             {dark ? <Sun /> : <Moon />}
@@ -1025,10 +1026,11 @@ function App() {
             <section className="pad">
               <div className="between wrap">
                 <div>
-                  <h3>Winter 2027/28 · Berlin time</h3>
+                  <h3>{targetIntake} intake · Berlin time</h3>
                   <p>
-                    Includes personal follow-ups. Restricted second rounds are
-                    excluded.
+                    Dates for applicants with a non-EU degree and your personal
+                    follow-ups. See programme details for other applicant
+                    groups.
                   </p>
                 </div>
                 <button
@@ -1040,7 +1042,12 @@ function App() {
                       ics(
                         upcoming.map((e) => [
                           e.date,
-                          e.title + " · " + e.p.name + " · " + e.p.university,
+                          [
+                            e.title,
+                            e.p.name,
+                            e.p.university,
+                            targetIntake,
+                          ].join(" · "),
                           e.p.id + e.k,
                         ]),
                       ),
@@ -1322,6 +1329,14 @@ function App() {
                     </BarChart>
                   </ResponsiveContainer>
                 </div>
+                <h3>Semester intakes and deadlines</h3>
+                <p>
+                  German universities generally offer winter and summer
+                  semesters. Some programmes only admit students in winter. This
+                  catalogue covers the {targetIntake} intake. Application dates
+                  can vary by applicant group or application route within the
+                  same semester.
+                </p>
                 <h3>How to read these records</h3>
                 <p>
                   Intake confirmation applies only to the dated notice. Standing
@@ -1619,40 +1634,39 @@ function App() {
                       : "No confirmed Winter 2027/28 closing date in this record. Standing schedules are for planning only."}
                   </div>
                 )}
-                {Object.entries(sections).map(([n, ks]) => (
-                  <div className="group" key={n}>
-                    <h3>{n}</h3>
-                    {ks
-                      .filter((k) => val(sel, k) != null)
-                      .map((k) => (
-                        <DetailRow
-                          key={k}
-                          k={k}
-                          p={sel}
-                          expand={[
-                            "warning",
-                            "moi",
-                            "end",
-                            "testDate",
-                          ].includes(k)}
-                        />
-                      ))}
-                    {!!ks.filter((k) => !sel.fields[k]).length && (
-                      <details className="muted">
-                        <summary>
-                          Unconfirmed fields (
-                          {ks.filter((k) => !sel.fields[k]).length})
-                        </summary>
-                        <p>
-                          {ks
-                            .filter((k) => !sel.fields[k])
-                            .map((k) => labels[k])
-                            .join(" · ")}
-                        </p>
-                      </details>
-                    )}
-                  </div>
-                ))}
+                {Object.entries(sections).map(([n, ks]) => {
+                  const missing = ks.filter(
+                    (k) => k !== "otherApplicants" && !sel.fields[k],
+                  );
+                  return (
+                    <div className="group" key={n}>
+                      <h3>{n}</h3>
+                      {ks
+                        .filter((k) => val(sel, k) != null)
+                        .map((k) => (
+                          <DetailRow
+                            key={k}
+                            k={k}
+                            p={sel}
+                            expand={[
+                              "warning",
+                              "moi",
+                              "end",
+                              "testDate",
+                            ].includes(k)}
+                          />
+                        ))}
+                      {missing.length > 0 && (
+                        <details className="muted">
+                          <summary>
+                            Unconfirmed fields ({missing.length})
+                          </summary>
+                          <p>{missing.map((k) => labels[k]).join(" · ")}</p>
+                        </details>
+                      )}
+                    </div>
+                  );
+                })}
                 <DetailRow k="kind" p={sel} />
                 <DetailRow k="degree" p={sel} />
               </>

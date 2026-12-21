@@ -6,7 +6,7 @@ An English-language Winter 2027/28 directory for international applicants with n
 
 For a local copy, open the separately supplied compiled HTML in a browser. In the project, the top-level index.html is source and needs Vite. Run npm ci and npm run dev with Node 24. Run npm run build for the standalone dist/index.html. Use npm run preview for a local production server.
 
-The programme table supports combined filters, sorting, cards, selectable columns and CSV. Select any programme to see sources. Select a documented field in Requirements to inspect the evidence. Use the bookmark to shortlist, the checkbox to compare up to five, and Track application to save a checklist, stage, task, deadline and notes. The calendar exports upcoming first-round events and tasks as ICS with a seven-day alarm. It does not send email or create automatic calendar subscriptions. Review the admission time before submitting.
+The programme table supports combined filters, sorting, cards, selectable columns and CSV. Select any programme to see sources. Select a documented field in Requirements to inspect the evidence. Use the bookmark to shortlist, the checkbox to compare up to five, and Track application to save a checklist, stage, task, deadline and notes. The calendar exports upcoming application dates, exam registration dates and personal tasks as ICS with a seven-day alarm. It does not send email or create automatic calendar subscriptions. Review the admission time before submitting.
 
 ## Publish on GitHub Pages
 
@@ -35,6 +35,12 @@ There is no shared profile or cloud sync. Settings → Import JSON accepts a bac
 
 Backups and CSV exports are plain text. Keep them offline. Anyone with access to this browser profile may be able to see the tracker. Sites on the same GitHub Pages origin can share local storage. Avoid credentials and sensitive documents. Map tiles load from OpenStreetMap when the map is opened. They require internet, and offline file previews may not show them. Official links open external sites.
 
+## Semester intakes and application periods
+
+Winter and summer are separate semester intakes. This catalogue targets Winter 2027/28. The target intake identifies the semester being researched. Intake status records whether the university has confirmed it for a programme.
+
+Use `scope`, `start` and `end` for the applicable applicant group and its application period. A university may publish different dates for other applicants starting in the same semester. Record these in `otherApplicants` with the group in `value`, eligibility conditions in `note` and an optional `period` containing ISO `start` and `end` dates. These dates are shown separately and excluded from the main deadline, application status and calendar. For example, [Bonn](https://www.informatik.uni-bonn.de/en/studies/examination-office/deadlines-at-a-glance) lists a period restricted to applicants who qualify for EEA status.
+
 ## Editorial scope
 
 The 21 December 2026 snapshot has 52 partial programme records from 36 institutions. It covers 18 stated winter application closing dates including one with a conflict warning. Some dates are central programme windows subject to international steps. The additional 188 official-site leads bring discovery to 101 institutions across 16 German states. Leads are page titles, not distinct, verified degree offers. A lead can be a German programme, a related academic page, an outdated route or a duplicate variant. No record has passed complete field-level review. Private institutions and complete scholarship, VPD, country, language-test and fee details remain research gaps.
@@ -48,7 +54,7 @@ A general MOI rule does not imply a specific ruling for Malaysia. The strict Mal
 1. Use data/research.json as a queue. Verify the programme and applicant category on the university's site. Check admission regulations, official language rules, the fee schedule and the correct portal.
 2. Add URLs in data/sources.json under unique short IDs. Set checked to the date you actually read the source. For an inaccessible portal use explicit warnings or omit it. Never store temporary sign-in URLs.
 3. Add or update data/programmes.json. Keep stable programme IDs for local records. Each field has value, source, section, status and note. Links have a source ID as the value. Use ISO dates for start and end only for announced winter 2027/28 dates. Put recurring schedules in usual. Leave missing values absent. Include a warning for conflicts. Only use a full verification flag after checking every relevant field, portal, applicant category and fee. Update the interface summary and date if changing the dataset scope.
-4. Remove reviewed queue entries. Run npm run check and npm run build. Check the layout after updates. Commit only public sources and data. For a later intake, fork the dataset and update date guards, policy labels, storage key and tests. This release is scoped to a single cycle.
+4. Remove reviewed queue entries. Run npm run check and npm run build. Check the layout after updates. Commit only public sources and data. For a later intake, fork the dataset and update date guards, policy labels, storage key and tests. This release covers the Winter 2027/28 intake only.
 5. Run node scripts/audit.mjs for missing details, current status and source age. Daily audit jobs write this to the GitHub summary. A full build also runs on the first day of each month.
 
 ## Monitoring and limitations

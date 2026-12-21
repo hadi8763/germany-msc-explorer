@@ -10,6 +10,7 @@ with sync_playwright() as x:
   p.on('pageerror',lambda e:errors.append(str(e)))
   p.on('dialog',lambda d:d.accept())
   p.set_default_timeout(3000)
+  p.clock.set_fixed_time("2026-12-21T12:00:00Z")
   p.goto(os.getenv('TEST_URL',Path('dist/index.html').absolute().as_uri()))
   def btn(name):return p.get_by_role('button',name=name,exact=True).first
   def click(name):btn(name).click()
@@ -48,16 +49,29 @@ with sync_playwright() as x:
   assert 'No results' in p.locator('main').inner_text()
   click('Clear all')
   click('Columns')
-  p.locator('dialog').get_by_text('Second deadline',exact=True).click()
+  columns=p.locator('dialog')
+  assert 'Second deadline' not in columns.inner_text()
+  for field in ('Target intake','Applicant category','Other applicant groups'):
+   columns.get_by_text(field,exact=True).click()
   p.locator('dialog footer .primary').click()
-  p.locator('.search input').fill('Bonn')
-  assert '15 Jul 2027' in p.locator('main').inner_text()
+  p.locator('.search input').fill('bonn-cs')
+  assert 'EEA applicants only · 15 Jun 2027 – 15 Jul 2027' in p.locator('main').inner_text()
+  p.locator('.prog:visible').first.click()
+  details=p.locator('dialog').inner_text()
+  assert 'Winter 2027/28 · Application dates' in details and 'Non-EEA applicants' in details
+  assert '1 May 2027' in details and 'EEA applicants only' in details
+  click('Close')
   with p.expect_download() as down:click('Export CSV')
-  assert 'Second deadline' in down.value.path().read_text()
+  exported=down.value.path().read_text()
+  assert 'Winter 2027/28' in exported and 'Non-EEA applicants' in exported
+  assert 'Second deadline' not in exported and 'EEA applicants only · 15 Jun 2027 – 15 Jul 2027' in exported
   nav('Deadlines')
-  if not btn('Export upcoming').is_disabled():
-   with p.expect_download() as down:click('Export upcoming')
-   assert 'BEGIN:VEVENT' in down.value.path().read_text()
+  with p.expect_download() as down:click('Export upcoming')
+  calendar=down.value.path().read_text()
+  events=[e for e in calendar.split('BEGIN:VEVENT') if 'UID:bonn-cs' in e]
+  assert len(events)==2 and all('Winter 2027/28' in e for e in events)
+  assert 'DTSTART;VALUE=DATE:20270401' in events[0]
+  assert 'DTSTART;VALUE=DATE:20270501' in events[1]
   nav('My profile')
   p.get_by_label('Maximum GPA').fill('4')
   p.get_by_label('Minimum passing GPA').fill('2')
